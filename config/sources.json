@@ -18,10 +18,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:31.100049+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.049751+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.nta.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:31.100049+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:50.049751+00:00",
     "scanError": "URLError"
   },
   {
@@ -38,15 +38,15 @@
     "handle": "",
     "owner": "Ministry of Communication and Information Technology",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:05.403302+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.050589+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://mocit.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:31.100865+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:50.050589+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -63,15 +63,15 @@
     "handle": "",
     "owner": "Office of the Prime Minister and Council of Ministers",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:05.403702+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.051075+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.opmcm.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:31.101443+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:50.051075+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -93,10 +93,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:31.102448+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.051699+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.ntc.net.np/",
-    "lastAttemptAt": "2026-11-28T02:12:31.102448+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:50.051699+00:00"
   },
   {
     "id": "np-ncell",
@@ -117,10 +117,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:31.105584+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.052628+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.ncell.com.np/en",
-    "lastAttemptAt": "2026-11-28T02:12:31.105584+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:50.052628+00:00"
   },
   {
     "id": "np-worldlink",
@@ -141,10 +141,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:31.106576+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:50.057410+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://worldlink.com.np/",
-    "lastAttemptAt": "2026-11-28T02:12:31.106576+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:50.057410+00:00"
   },
   {
     "id": "np-vianet",
@@ -165,10 +165,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:32.407288+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:52.566178+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.vianet.com.np/",
-    "lastAttemptAt": "2026-11-28T02:12:32.407288+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:52.566178+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -190,10 +190,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:33.475168+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:52.683391+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.subisu.net.np/",
-    "lastAttemptAt": "2026-11-28T02:12:33.475168+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:52.683391+00:00",
     "scanError": "URLError"
   },
   {
@@ -215,10 +215,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:33.995011+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:52.974788+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://dishhome.com.np/",
-    "lastAttemptAt": "2026-11-28T02:12:33.995011+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:52.974788+00:00",
     "scanError": "URLError"
   },
   {
@@ -240,10 +240,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:34.391793+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:53.380553+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://cgnet.com.np/",
-    "lastAttemptAt": "2026-11-28T02:12:34.391793+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:53.380553+00:00"
   },
   {
     "id": "np-techpana",
@@ -267,7 +267,7 @@
     "lastCollectedAt": null,
     "scope": "Nepal",
     "verificationUrl": "https://www.techpana.com/",
-    "lastAttemptAt": "2026-11-28T02:12:34.538260+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:54.424254+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -289,10 +289,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:34.643483+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:54.502854+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://ictsamachar.com/",
-    "lastAttemptAt": "2026-11-28T02:12:34.643483+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:54.502854+00:00",
     "scanError": "URLError"
   },
   {
@@ -314,10 +314,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:34.912790+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:54.532396+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.gadgetbytenepal.com/",
-    "lastAttemptAt": "2026-11-28T02:12:34.912790+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:54.532396+00:00"
   },
   {
     "id": "np-nepalitelecom",
@@ -338,10 +338,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:35.339214+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:54.830959+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.nepalitelecom.com/",
-    "lastAttemptAt": "2026-11-28T02:12:35.339214+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:54.830959+00:00"
   },
   {
     "id": "np-ictbyte",
@@ -362,10 +362,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:35.421335+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:54.960556+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://ictbyte.com/",
-    "lastAttemptAt": "2026-11-28T02:12:35.421335+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:54.960556+00:00"
   },
   {
     "id": "np-kathmandupost",
@@ -386,10 +386,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:35.505574+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:54.977789+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://kathmandupost.com/",
-    "lastAttemptAt": "2026-11-28T02:12:35.505574+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:54.977789+00:00"
   },
   {
     "id": "np-onlinekhabar",
@@ -410,10 +410,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:36.525193+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.069969+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://english.onlinekhabar.com/",
-    "lastAttemptAt": "2026-11-28T02:12:36.525193+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:56.069969+00:00",
     "scanError": "IncompleteRead"
   },
   {
@@ -435,10 +435,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:36.755955+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.139599+00:00",
     "scope": "Nepal-only",
     "verificationUrl": "https://www.huawei.com/en/news",
-    "lastAttemptAt": "2026-11-28T02:12:36.755955+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:56.139599+00:00"
   },
   {
     "id": "np-nokia",
@@ -459,10 +459,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:37.034882+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.282892+00:00",
     "scope": "Nepal-only",
     "verificationUrl": "https://www.nokia.com/newsroom/",
-    "lastAttemptAt": "2026-11-28T02:12:37.034882+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:56.282892+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -484,10 +484,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:37.419174+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.509748+00:00",
     "scope": "Nepal-only",
     "verificationUrl": "https://www.zte.com.cn/global/about/news.html",
-    "lastAttemptAt": "2026-11-28T02:12:37.419174+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:56.509748+00:00"
   },
   {
     "id": "np-ericsson",
@@ -511,7 +511,7 @@
     "lastCollectedAt": null,
     "scope": "Nepal-only",
     "verificationUrl": "https://www.ericsson.com/en/newsroom",
-    "lastAttemptAt": "2026-11-28T02:12:38.432595+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:56.733455+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -533,10 +533,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:38.515893+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.794992+00:00",
     "scope": "Nepal-only",
     "verificationUrl": "https://newsroom.cisco.com/",
-    "lastAttemptAt": "2026-11-28T02:12:38.515893+00:00"
+    "lastAttemptAt": "2026-11-29T00:49:56.794992+00:00"
   },
   {
     "id": "np-nrb",
@@ -557,10 +557,10 @@
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-28T02:12:39.266872+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:56.877753+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://www.nrb.org.np/",
-    "lastAttemptAt": "2026-11-28T02:12:39.266872+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:56.877753+00:00",
     "scanError": "RemoteDisconnected"
   },
   {
@@ -577,15 +577,15 @@
     "handle": "",
     "owner": "Nepal Law Commission",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:12.276447+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:57.477426+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://lawcommission.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:39.911579+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:57.477426+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -610,7 +610,7 @@
     "lastCollectedAt": null,
     "scope": "Nepal",
     "verificationUrl": "https://rajpatra.dop.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:40.959667+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:57.581038+00:00",
     "scanError": "URLError"
   },
   {
@@ -627,15 +627,15 @@
     "handle": "",
     "owner": "Public Procurement Monitoring Office",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:12.812781+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:57.862371+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://ppmo.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:42.620442+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:57.862371+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -652,15 +652,15 @@
     "handle": "",
     "owner": "Inland Revenue Department",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:13.388337+00:00",
+    "lastCollectedAt": "2026-11-29T00:49:59.791041+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://ird.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:43.725562+00:00",
+    "lastAttemptAt": "2026-11-29T00:49:59.791041+00:00",
     "scanError": "HTTPError"
   },
   {
@@ -677,15 +677,15 @@
     "handle": "",
     "owner": "Investment Board Nepal",
     "enabled": true,
-    "status": "扫描失败·待重试",
-    "statusEn": "Scan failed; retry needed",
+    "status": "官网可读取·内容待核验",
+    "statusEn": "Website readable; content pending review",
     "posts14d": null,
     "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
     "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-    "lastCollectedAt": "2026-11-27T02:25:14.725812+00:00",
+    "lastCollectedAt": "2026-11-29T00:50:00.367879+00:00",
     "scope": "Nepal",
     "verificationUrl": "https://ibn.gov.np/",
-    "lastAttemptAt": "2026-11-28T02:12:44.072063+00:00",
+    "lastAttemptAt": "2026-11-29T00:50:00.367879+00:00",
     "scanError": "HTTPError"
   },
   {
