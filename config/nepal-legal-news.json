@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:50.049751+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:46.912412+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:50.049751+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:46.912412+00:00",
       "scanError": "URLError"
     },
     {
@@ -50,10 +50,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:50.050589+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:46.913291+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:50.050589+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:46.913291+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -75,10 +75,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:56.877753+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:53.269742+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-11-29T00:49:56.877753+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:53.269742+00:00",
       "scanError": "RemoteDisconnected"
     },
     {
@@ -100,10 +100,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:57.477426+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:53.363102+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:57.477426+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:53.363102+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -128,7 +128,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:57.581038+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:53.419795+00:00",
       "scanError": "URLError"
     },
     {
@@ -150,10 +150,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:57.862371+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:53.606720+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:57.862371+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:53.606720+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -175,10 +175,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:49:59.791041+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:54.766831+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:49:59.791041+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:54.766831+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -200,10 +200,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-11-29T00:50:00.367879+00:00",
+      "lastCollectedAt": "2026-11-30T01:38:55.297121+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-11-29T00:50:00.367879+00:00",
+      "lastAttemptAt": "2026-11-30T01:38:55.297121+00:00",
       "scanError": "HTTPError"
     }
   ],
