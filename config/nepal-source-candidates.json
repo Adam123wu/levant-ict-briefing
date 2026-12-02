@@ -1,614 +1,14 @@
 {
   "country": "尼泊尔",
-  "generatedAt": "2026-12-01T09:06:38.398236+00:00",
+  "generatedAt": "2026-12-02T15:47:57.016108+00:00",
   "candidates": [
-    {
-      "id": "88db51f41bc09590425a",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/bkayata-rakama-thakhal-garana-samabnathha-saravajanaka-sacana",
-      "titleOriginal": "बक्यौता रकम दाखिला गर्ने सम्बन्धी सार्वजनिक सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "5a8e47a69ebc5cd0aeef",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/tharasaniacara-savaka-saniacalna-tatha-parayaga-samabnathha-saravajanaka-sacana",
-      "titleOriginal": "दूरसञ्चार सेवाको सञ्चालन तथा प्रयोग सम्बन्धी सार्वजनिक सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "c2b32ec6acf3908939e5",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/sal-bsal-aarathaka-aina-bmajama-lgana-shalka-thasatara-va-karama-lgana-jaravana-tatha-byaja-manaha-samabnathha-sacana",
-      "titleOriginal": "साल बसाली आर्थिक ऐन बमोजिम लाग्ने शुल्क, दस्तुर वा करमा लाग्ने जरिवाना तथा ब्याज मिनाहा सम्बन्धी सूचना।",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "4c09a2dceee1b36fbacf",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/tharasaniacara-sava-thasatarasaga-samabnathhata-aavashayaka-kagajatahanpr-sahata-karaya-thanabhatara-vavaranae-pasha-garana-samabnathha-atayanata-jarara-sacana",
-      "titleOriginal": "दूरसञ्चार सेवा दस्तुरसँग सम्बन्धित आवश्यक कागजातहरू सहित १० कार्य दिनभित्र विवरण पेश गर्ने सम्बन्धी अत्यन्त जरुरी सूचना।",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "98a3905b8c2f2fb11734",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/shara-inanabhatabha-kamayanakashana-sasatama-paralka-inataranata-ii-mal-sahata-savaka-anamatapatara-kharaja-garaeka-samabnathha-atayanata-jarara-sacana",
-      "titleOriginal": "श्री इन्नोभेटिभ कम्युनिकेशन सिस्टम प्रा.लि.को इन्टर्नेट (ई-मेल सहित) सेवाको अनुमतिपत्र खारेज गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "51439eebdbc6cb798e83",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/shara-dabhaina-satarama-natavaraka-paralka-inataranata-ii-mal-sahata-savaka-anamatapatara-kharaja-garaeka-samabnathha-atayanata-jarara-sacana",
-      "titleOriginal": "श्री डिभाइन स्ट्रीम नेटवर्क प्रा.लि.को इन्टर्नेट (ई-मेल सहित) सेवाको अनुमतिपत्र खारेज गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "c767716f9205ef23d2b4",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/public-notice-for-selection-of-cyber-security-consulting-firms-8",
-      "titleOriginal": "Public Notice for selection of Cyber Security Consulting Firms",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "ab88271376f3b5104973",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-127",
-      "titleOriginal": "श्री आइटेल नेटवर्क प्रा.लि.को नेटवर्क सेवा र इन्टर्नेट (इमेल सहित) सेवाको अनुमतिपत्र खारेज गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "da85879cab672508a701",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/re-notice-extension-of-submission-deadline-invitation-for-application-for-auction-of-residual-spectrum-in-800-mhz-band",
-      "titleOriginal": "RE-NOTICE: EXTENSION OF SUBMISSION DEADLINE (Invitation for Application for Auction of Residual Spectrum in 800 MHz Band)",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "6e4393b06888b38c3490",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/b-bb-b-b-b-b",
-      "titleOriginal": "८०० मेगाहर्ज व्याण्डको बाँकी फ्रिक्वेन्सी बढाबढसँग सम्बन्धित प्रि-बिड बैठक सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "d43c52e1ad844960801a",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/i-l-l-a-e-b-a",
-      "titleOriginal": "श्री युनाइटेड टेलिकम लिमिटेडको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "7b41093de71de3b0e383",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-9",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको कोष व्यवस्थापन सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "dd56e10bc94bffe1d53b",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/public-notice-for-selection-of-cyber-security-consulting-firms-6",
-      "titleOriginal": "Public Notice for selection of Cyber Security Consulting Firms",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "2e22ae44666dc6f973b6",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-8",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको कोष व्यवस्थापन सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "90caa88090a533b12395",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-a-e-b",
-      "titleOriginal": "स्पेस लिंक प्रा. लि.को नेटवर्क सेवाको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "243d2022a798d45a2747",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ntarfp20828301re-aa-l-b",
-      "titleOriginal": "NTA/RFP/2082/83/01(Re) को आर्थिक प्रस्ताव खोल्ने सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "46e3ff1cb7b56825a65d",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/e-u-ulb-u",
-      "titleOriginal": "एकीकृत दूरसञ्चार नीतिको मस्यौदा उपर राय सुझाव उपलब्ध गराउने सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "ef9a23b58accd7b05237",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-e-a",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणबाट जारी गरिएको अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "dc98daff5c3c08bab44d",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/invitation-for-comments-and-suggestions-on-the-draft-mobile-broadband-enhancement-plan-nepals-road-to-5g",
-      "titleOriginal": "Invitation for Comments and Suggestions on the Draft Mobile Broadband Enhancement Plan (Nepal’s Road to 5G)",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "b3dc8362c2bf6ddb77a8",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-u-b-1",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणमा मौजुदा सूची दर्ता गराउने सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "01f4b7b545209fc1d6c4",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ntarfp20828301re-b-rfp-document-b-a",
-      "titleOriginal": "परामर्श सेवा [NTA/RFP/2082/83/01(Re)] खरिद सम्बन्धी RFP Document का सम्बन्धमा अत्यन्त जरूरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "aa2af9078d20828cfd9a",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-120",
-      "titleOriginal": "अनधिकृत रूपमा दूरसञ्चार/इन्टरनेट सेवा सञ्चालन तथा प्रयोग नगर्ने/नगराउने सम्बन्धी सार्वजनिक सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "409e80e3bfff0f21d8c1",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/bl-l-a-e-b",
-      "titleOriginal": "श्री बुटवल पावर कम्पनी लिमिटेडको ग्रामीण भिस्याट सेवाको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "4d6b7981536478759da0",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-i-iil-a-e-b",
-      "titleOriginal": "श्री सिम्पल मिडिया नेटवर्क प्रा.लि.को इन्टर्नेट (ईमेल सहित) सेवाको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "bdf4a2fa4305e0a5513a",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/contract-no-ntarfp20828301-b-b-e-b",
-      "titleOriginal": "Contract No NTA/RFP/2082/83/01 सम्बन्धी खरिद कारबाही रद्द गरिएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "75d82551ac47fc09616a",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-4",
-      "titleOriginal": "तार व्यवस्थापन गर्ने कार्यका लागि नेपाल दूरसञ्चार प्राधिकरणको जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "7430052e4fd48db10052",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-i-il-a-e-b",
-      "titleOriginal": "श्री टि.पि. लिंक नेटवर्क प्रा.लि.को इन्टर्नेट (इमेल सहित) सेवाको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "d986c9ad6034a79073dc",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ntarfp20828301-aa-l-b",
-      "titleOriginal": "NTA/RFP/2082/83/01 को आर्थिक प्रस्ताव खोल्ने सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "081db819960ea10ef227",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/i-il-lii-i-b",
-      "titleOriginal": "इन्टर्नेट (इमेल सहित) सेवा प्रदायकहरूलाई सफाइको मौका दिने सम्बन्धी सार्वजनिक सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "35749c2f06ecc6f60358",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/u-a",
-      "titleOriginal": "उपभोक्ता हक/हित संरक्षण गरी गुणस्तरीय सेवा प्रवाह गर्ने सम्वन्धमा अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "d8668e74dbd1c962ef42",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-119",
-      "titleOriginal": "श्री कृति दर्शन मिडिया प्रा.लि.को इन्टरनेट (इमेल सहित) सेवाको अनुमतिपत्र स्वतः रद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "807a4c15cff6a7eace72",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-b-a-4",
-      "titleOriginal": "रोयल्टी तथा ग्रामीण दूरसञ्चार विकास कोष रकम दाखिला गर्ने सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "0525544f688a2fce8392",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/bb-l-b-ulb-u-b-l-1",
-      "titleOriginal": "\"ब्रोडब्याड सेवा सञ्चालनमा रहे/नरहेको\" सम्बन्धमा जानकारी उपलब्ध गराउने बारेमा नेपाल दूरसञ्चार प्राधिकरणको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "01f7d0816ad5727e2b90",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/i-b-b-a",
-      "titleOriginal": "सरसफाइकर्मी खरिद सम्बन्धी कागजातको प्रावधानको संशोधन सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "af4cae97987c92a38bce",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-118",
-      "titleOriginal": "श्री गोरेटो कम्यूनिकेशन प्रा.लि.को ग्रामीण इन्टर्नेट (इमेल सहित) सेवाको अनुमतिपत्र स्वतःरद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "d7613ec729a79791456e",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-116",
-      "titleOriginal": "श्री एयरसन इन्टर्नेट प्रा.लि.को इन्टर्नेट (इमेल सहित) सेवाको अनुमतिपत्र स्वतःरद्द भएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "cdd606142ee30acf0a7d",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-117",
-      "titleOriginal": "दूरसञ्चार सेवा दस्तुर वापतको रकम दाखिला गरी प्राधिकरणलाई जानकारी गराउने सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "ebaa0cd52675c0a3e8ae",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-l-a-1",
-      "titleOriginal": "लोगो प्रयोग सम्बन्धी नेपाल दूरसञ्चार प्राधिकरणको अत्यन्त जरुरी सूचना !",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "2d70f22bb5a80e447dcc",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ll-b-b-4",
-      "titleOriginal": "लिलाम बिक्री सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "958554ac092166a75c59",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-115",
-      "titleOriginal": "ग्रामीण दूरसञ्चार विकास कोष प्रयोग गरी स्थानीय तह मार्फत ब्रोडब्याण्ड इन्टरनेट सेवा पुर्‍याउने कार्यक्रमहरूलाई निरन्तरता नदिने सम्बन्धमा नेपाल दूरसञ्चार प्राधिकरणको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "537765fb39b4322c64b1",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-114",
-      "titleOriginal": "रेडियो उपकरणहरु अवैध रुपमा प्रयोग नगर्ने/नगराउने सम्बन्धमा नेपाल दूरसञ्चार प्राधिकरणबाट जारी गरिएको अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "1ed1ba2894bb02067514",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-7",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको ग्रामीण दूरसञ्चार विकास कोष व्यवस्थापन सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "3f8f2d9c71cbe553ba6b",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/public-notice-for-selection-of-cyber-security-consulting-firms-to-get-enlisted-in-a-roster-of-nta-as-is-auditorcloud-auditor-for-fy-208283-202526",
-      "titleOriginal": "Public Notice for selection of Cyber Security Consulting Firms To get enlisted in a roster of NTA as IS Auditor/Cloud Auditor for FY 2082/83 (2025/26)",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "4a5ca21dc9004c93591d",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ll-b-b-3",
-      "titleOriginal": "लिलाम बिक्री सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "9151b4db642beacd7984",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-l-b-a-3",
-      "titleOriginal": "रोयल्टी तथा ग्रामीण दूरसञ्चार विकास कोष रकम दाखिला गर्ने सम्बन्धी अत्यन्त जरुरी सूचना।",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "f33b74a3dc36343494fc",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-113",
-      "titleOriginal": "श्री लुप नेटवर्कस् लिमिटेडको इन्टर्नेट (ईमेल सहित) सेवा र नेटवर्क सेवा प्रदायकको अनुमतिपत्र रद्द गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "2ecb8dbcf00c98509f7c",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-112",
-      "titleOriginal": "श्री गण्डकी कम्युनिकेशन प्रा.लि.को इन्टर्नेट (ईमेल सहित) सेवाको अनुमतिपत्र रद्द गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "fd2f263049e657dfe985",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/b-7",
-      "titleOriginal": "ग्रामीण दूरसञ्चार विकास कोष व्यवस्थापन सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "4f965a55979ca4f23ae6",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/i-aa-u-l-a",
-      "titleOriginal": "इन्टर्नेट सेवा प्रदायकहरु र आम उपभोक्ताहरुमा नेपाल दूरसञ्चार प्राधिकरणको अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "b23df0f0cf78fd02997f",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-u-b",
-      "titleOriginal": "नेपाल दूरञ्चार प्राधिकरणमा मौजुदा सूची दर्ता गराउने सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "2ef09c3d2c37ec2d6efd",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-110",
-      "titleOriginal": "वाईफाई हटस्पट सेवा सञ्चालन सम्बन्धमा नेपाल दूरसञ्चार प्राधीकरणबाट जारी गरिएको अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "387b884b552c25579264",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/telegram-app-l-b-b-a",
-      "titleOriginal": "Telegram App तत्काल बन्द गर्ने सम्बन्धी अत्यन्त जरुरी सूचना !",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "7b2e8562e56dadc6d730",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-109",
-      "titleOriginal": "अनधिकृत Application to Person (A2P) SMS Terminate कार्य नगर्न/नगराउन सम्बन्धी सार्वजनिक सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "6429db87c17649fbdaf8",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/re-notice-on-consultation-paper-on-ipv6-migration-byelaw-20822025",
-      "titleOriginal": "Re - Notice on Consultation Paper on IPv6 Migration Byelaw, 2082(2025)",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "7ddfff15b922860a32c2",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ll-b-b-2",
-      "titleOriginal": "लिलाम बिक्री सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "e6daa94382ce87348020",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/l-b-6",
-      "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको ग्रामीण दूरसञ्चार विकास कोष व्यवस्थापन सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "5effc31e047ecbfef377",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/a-le-b-l",
-      "titleOriginal": "अनुमति लिएर मात्र फ्रिक्वेन्सी प्रयोग गर्ने सम्बन्धमा नेपाल दूरसञ्चार प्राधिकरणको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "46eab22169f3b35df4ce",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/ll-b-b-1",
-      "titleOriginal": "लिलाम बिक्री सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "0efc5ef41feb2f0ae111",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/notice-on-consultation-paper-on-ipv6-migration-byelaw-20822025",
-      "titleOriginal": "Notice on Consultation Paper on IPv6 Migration Byelaw, 2082(2025)",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "f437cfaffefd920dd43f",
-      "sourceId": "np-nta",
-      "country": "尼泊尔",
-      "url": "https://www.nta.gov.np/content/-108",
-      "titleOriginal": "श्री हक नेट प्रा.लि.को इन्टर्नेट (इमेल सहित) सेवाको अनुमतिपत्र रद्द गरिएको सम्बन्धी अत्यन्त जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599012+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
     {
       "id": "ace63fb510f3a8c6e2f1",
       "sourceId": "np-mocit",
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13226/notice-that-opinions-suggestions-are-requested-on-the/",
       "titleOriginal": "मिडिया काउन्सिल सम्बन्धी कानूनलाई संशोधन र एकीकरण गर्न बनेको विधेयक‌को मस्यौदामा राय/सुझाव माग गरिएको सूचना !",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -618,7 +18,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13211/procedure-of-pudfssdblic-welfare-advertising--2082-in/",
       "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको सदस्य (लेखा तथा लेखापरीक्षण र कानून) पदका संक्षिप्त सूचीमा परेका उम्मेदवारहरूको व्यावसायिक कार्ययोजनाको प्रस्तुतीकरण र अन्तर्वार्ताको कार्यतालिका।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -628,7 +28,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13210/procedure-of-pubgfflic-welfare-advertising--2082-in/",
       "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको सदस्य (प्रशासन र प्राविधिक , बजार व्यवस्थापन) पदका संक्षिप्त सूचीमा परेका उम्मेदवारहरूको व्यावसायिक कार्ययोजनाको प्रस्तुतीकरण र अन्तर्वार्ताको कार्यतालिका।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -638,7 +38,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13209/procedure-of-public-welfare-advdfdsdertising--2082-in/",
       "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको अध्यक्ष पदका संक्षिप्त सूचीमा परेका उम्मेदवारहरूको व्यावसायिक कार्ययोजनाको प्रस्तुतीकरण र अन्तर्वार्ताको कार्यतालिका।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -648,7 +48,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13203/notice---invitation-for-proposals-for-ebc-k-project/",
       "titleOriginal": "सूचना: \"Invitation for Proposals for EBC-K Project 2026 To Facilitate the Use of ICT Applications in the Asia-Pacific\" प्रस्ताव पेस गर्ने सम्बन्धमा",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -658,7 +58,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13202/notice---international-collaborative-research-and-ict-pilot/",
       "titleOriginal": "सूचना: \"International Collaborative Research and ICT Pilot Project for Rural areas for 2026, Funded by Government of Japan\" प्रस्ताव पेस गर्ने सम्बन्धमा",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -668,7 +68,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13201/notice-that-the-professional-action-plan-presentation/",
       "titleOriginal": "सार्वजनिक सेवा प्रसारण संस्थाको अध्यक्ष पदमा नियुक्तिका लागि उम्मेदवारहरुको व्यावसायिक कार्ययोजना प्रस्तुतीकरण तथा अन्तर्वार्ता कार्यक्रम निर्धारण गरिएको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -678,7 +78,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13198/notification-regarding-reee-application-for-the-post-of/",
       "titleOriginal": "नेपाल दूरसञ्चार प्राधिकरणको सदस्य (कानुन) पदको लागि पून दरखास्त आह्वान गरिएको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -688,7 +88,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13199/notice-of-professional-action-plan-presentation-and/",
       "titleOriginal": "सूरक्षण मुद्रण केन्द्रको कार्यकारी निर्देशक पदको व्यावसायिक कार्ययोजना प्रस्तुतीकरण र अन्तर्वार्ताको कार्यतालिकाको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -698,7 +98,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/12999/information-and-information-notice-of-the-family/",
       "titleOriginal": "सामाजिक सञ्जालको प्रयोगलाई व्यवस्थित गर्ने सम्बन्धमा सञ्चार तथा सूचना प्रविधि मन्त्रालयको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -708,7 +108,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/pages/16221178",
       "titleOriginal": "फ्रिक्वेन्सी व्यवस्थापन तथा प्रविधि विश्लेषण महाशाखा",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -718,7 +118,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/pages/2621015",
       "titleOriginal": "दूरसञ्चार सेवा प्रदायक",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -728,7 +128,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/pages/2631016",
       "titleOriginal": "इन्टरनेट सेवा प्रदायक",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -738,7 +138,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13200/press-releasenewbdhd/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -748,7 +148,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13190/press-releasenew-new/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -758,7 +158,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/8383/8383-notice-regarding-regulating-th/",
       "titleOriginal": "सामाजिक सञ्जालको प्रयोगलाई व्यवस्थित गर्ने सम्बन्धमा सञ्‍चार तथा सूचना प्रविधि मन्त्रालयको सूचना",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -768,7 +168,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/6420/6420-press-release/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -778,7 +178,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/carousel-detail/1766/",
       "titleOriginal": "मा. सञ्चार तथा सूचना प्रविधि मन्त्री श्री डा.विक्रम तिमिल्सिना ज्यूबाट हुलाक टिकटमा टाँचा प्रदान गर्दै।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -788,7 +188,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/carousel-detail/1767/",
       "titleOriginal": "मा. सूचना तथा सञ्चार मन्त्री श्री डा. बिक्रम तिमिल्सिना ज्यू गोरखापत्र प्रकाशनको १२६औँ वर्ष प्रवेशका अवसरमा आयोजित कार्यक्रममा ।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -798,7 +198,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/carousel-detail/1768/",
       "titleOriginal": "हिमालयन लिट्रेचर फेस्टिभल एन्ड राइटर्स वर्कसप २०२६’ लाई सम्बोधन गर्नुहुँदै मा. सूचना तथा सञ्चारमन्त्री डा. बिक्रम तिमिल्सिना ।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -808,7 +208,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/carousel-detail/92/",
       "titleOriginal": "सूचना तथा सञ्चार मन्त्रालय",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -818,7 +218,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13251/notice-regardinng-the-call-for-applications-of/",
       "titleOriginal": "सार्वजनिक सेवा प्रसारण संस्थाको अध्यक्ष पदमा नियुक्तिका लागि नाम सिफारिस गर्न गठित समितिको दरखास्त आव्हान सम्बन्धी सूचना (प्रथम पटक प्रकाशित मिति २०८३/०८/०५)",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -828,7 +228,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13247/the-notification-regarding-the-incentive-subsidy-for/",
       "titleOriginal": "चलचित्र निर्माणमा प्रोत्साहन अनुदान सम्बन्धी सूचना रद्द गरिएको",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -838,7 +238,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13243/qualification-and-othhshsndjer-details-required-to-apply/",
       "titleOriginal": "बोलपत्र आह्वान सम्बन्धी सूचना १ कात्तिक, २०८३",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -848,7 +248,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13235/notice-regarding-revision-of-bid/",
       "titleOriginal": "बोलपत्र संशोधन सम्बन्धी सूचना २६ भदौ, २०८३",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -858,7 +258,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13036/aptitis-related-to-syllabandi-values-/",
       "titleOriginal": "सिलबन्दी दरभाउ सम्बन्धी संसोधीत सूचना । १० बैशाख, २०८२",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -868,7 +268,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13230/press-release-bipad/",
       "titleOriginal": "Press Release ११ भदौ, २०८३",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -878,7 +278,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/11035/11035-press-release/",
       "titleOriginal": "प्रेस विज्ञप्ति २० बैशाख, २०८१",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -888,7 +288,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/11034/11034-sdkjfkjsdfkj/",
       "titleOriginal": "राष्ट्रिय सूचना तथा सञ्चार प्रविधि दिवस- २०८१ को उपलक्ष्यमा श्रीमान् सचिवज्यूको शुभकामना सन्देश। २० बैशाख, २०८१",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -898,7 +298,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13250/notice-regarding-the-call-for-applicationns-of/",
       "titleOriginal": "सार्वजनिक सेवा प्रसारण संस्थाको अध्यक्ष पदमा नियुक्तिका लागि नाम सिफारिस गर्न गठित समितिको दरखास्त आव्हान सम्बन्धी सूचना (प्रथम पटक प्रकाशित मिति २०८३/०८/०५) ८ असोज, २०८३",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -908,7 +308,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/content/13122/30-achievements-of-the-ministry-of-communication/",
       "titleOriginal": "सञ्चार तथा सूचना प्रविधि मन्त्रालयका ३ महिनाको ३० उपलब्धीहरु ।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -918,7 +318,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1093",
       "titleOriginal": "सूचना तथा सञ्चार मन्त्रालयमा २०८३ जेठ २० गते बुधबार संघ प्रदेश र स्थानीय तह (समन्वय तथा अन्तरसम्बन्ध) ऐन २०७७ को दफा २२ अन्तरगतको विषयगत समितिको बैठक आयोजना गरिएको छ । ४ फोटोहरू",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -928,7 +328,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1092",
       "titleOriginal": "सूचना तथा सञ्चारमन्त्री डा विक्रम तिमिल्सिना र संयुक्त राष्ट्रसंघअन्तर्गतको अन्तर्राष्ट्रिय दूरसञ्चार संघ (इन्टरनेसनल टेलिकम्युनिकेसन युनियन–आइटियु) को दक्षिणपूर्व एशिया तथा एशिया–प्रशान्त क्षेत्रका सदस्य राष्ट्रहरूका लागि क्षेत्रीय प्रतिनि",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -938,7 +338,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1091",
       "titleOriginal": "मा. सूचना तथा सञ्चार मन्त्री श्री डा. बिक्रम तिमिल्सिना ज्यू गोरखापत्र प्रकाशनको १२६औँ वर्ष प्रवेशका अवसरमा आयोजित कार्यक्रममा । २ फोटोहरू",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -948,7 +348,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1090",
       "titleOriginal": "मा. सञ्चार तथा सूचना प्रविधि मन्त्री श्री डा.विक्रम तिमिल्सिना ज्यूबाट विभागहरुको भ्रमण तथा निरिक्षण ५ फोटोहरू",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -958,7 +358,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1089",
       "titleOriginal": "मा. सञ्चार तथा सूचना प्रविधि मन्त्री श्री डा. विक्रम तिमिल्सिना ज्यूको स्वागत कार्यक्रम। ३ फोटोहरू",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -968,7 +368,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/gallery/detail/1087",
       "titleOriginal": "माननीय सञ्चार तथा सूचना प्रबिधि मन्त्री जगदीश खरेलज्यूबाट राष्ट्रिय ए.आई. केन्द्रको उद्घाटन गर्नुहुँदै।",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -978,7 +378,7 @@
       "country": "尼泊尔",
       "url": "https://mocit.gov.np/pages/16161162",
       "titleOriginal": "नेपाल सरकारका विभिन्न निकायहरुमा तोकिएका प्रवक्ता र सूचना अधिकारीको सूचि",
-      "observedAt": "2026-12-01T09:06:12.599890+00:00",
+      "observedAt": "2026-12-02T15:47:30.996718+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -988,7 +388,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/613/pressreleasemakawanpur/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -998,7 +398,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/610/notice-regarding-invitation-of-tender-for-procurement/",
       "titleOriginal": "Procurement of ICT Equipment को बोलपत्र आबह्वान सम्बन्धी सूचना,2083-84",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1008,7 +408,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/606/guidelines-on-use-and-promotion-of-indigenous/",
       "titleOriginal": "सार्वजनिक खरिदमा स्वदेशी उत्पादनको प्रयोग र प्रवर्धनसम्बन्धी निर्देशिका,२०८३",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1018,7 +418,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/605/notice-regarding-the-call-for-applications-of/",
       "titleOriginal": "सफ्टवेयर विकास तथा सञ्चालन केन्द्रका लागि विज्ञको दरखास्त आह्वान सम्बन्धी सूचना ।",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1028,7 +428,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/599/notice-regarding-appointment-to-the-post-of/",
       "titleOriginal": "सफ्टवेयर विकास तथा सञ्चालन केन्द्रको कार्यकारी निर्देशक पदमा नियुक्ति सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1038,7 +438,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/597/notification-regarding-the-approval-of-the-letter/",
       "titleOriginal": "सरसफाइ सेवा खरिद सम्बन्धी बोलपत्र स्वीकृत गर्ने आसयको सूचना (LOI)",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1048,7 +448,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/596/information-regarding-the-interview-of-the-chief/",
       "titleOriginal": "सफ्टवेयर बिकास तथा सञ्चालन केन्द्रको प्रमुख कार्यकारी अधिकृतको अन्तर्वार्ता सम्बन्धी सूचना ।।",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1058,7 +458,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/595/notice-regarding-the-revision-of-the-tender/",
       "titleOriginal": "सरसफाइ सेवा खरिदका लागि आह्वान गरिएको बोलपत्रको कागजात संशोधन सम्बन्धी सूचना ।",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1068,7 +468,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/594/notice-of-tender-invitation-for-procurement-of/",
       "titleOriginal": "सरसफाई सम्बन्धी कार्यका लागि बोलपत्र आह्वानको सूचना",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1078,7 +478,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/593/notification-for-inviting-applications-for-the-post/",
       "titleOriginal": "सफ्टवेयर विकास र सञ्चालन केन्द्रको कार्यकारी निर्देशक पदको लागि आवेदन आह्वान सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1088,7 +488,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/585/press-release-2026/",
       "titleOriginal": "प्रेश विज्ञप्ती",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1098,7 +498,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/584/information-on-human-rights-awards/",
       "titleOriginal": "मानव अधिकार पुरस्कार सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1108,7 +508,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/582/pressabiralbarsha/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1118,7 +518,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/578/press/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1128,7 +528,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/574/notice-regarding-presentation-and-interview-for-the/",
       "titleOriginal": "लगानी बोर्डको प्रमुख कार्याकारी अधिकृतको नियुक्तिका लागि प्रस्तुतिकरण र अन्तरवार्ता सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1138,7 +538,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/533/format-of-application-form-as-per-schedule-1/",
       "titleOriginal": "सार्वजनिक खरिद पुनरावलोकन समितिको रिक्त अध्यक्ष र सदस्य पदमा दरखास्तका लागि अनुसूची-१ र अनुसूची-२ बमोजिमको आवेदन फारामको ढाँचा।",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1148,7 +548,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/522/press-release-5-176/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1158,7 +558,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/519/press-releasee/",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1168,7 +568,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/our-team-detail/16/",
       "titleOriginal": "श्री राजन भट्टराई उपसचिव - सहायक प्रवक्ता एवं सूचना अधिकारी",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1178,7 +578,7 @@
       "country": "尼泊尔",
       "url": "https://www.opmcm.gov.np/content/612/remuneration-and-social-security/",
       "titleOriginal": "सार्वजनिक खरिदमा आबद्ध श्रमिकको पारिश्रमिक तथा सामाजिक सुरक्षा सम्बन्धी कार्यविधि, २०८३",
-      "observedAt": "2026-12-01T09:06:12.600411+00:00",
+      "observedAt": "2026-12-02T15:47:30.997449+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1188,7 +588,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/procurement-content",
       "titleOriginal": "Procurement Notices (Fiscal Year 2083/84)",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1198,7 +598,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/proactive-disclosure",
       "titleOriginal": "स्वत: प्रकाशन (Proactive Disclosure)",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1208,7 +608,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/notice-regarding-nt-telecom-offices-to-remain-open-during-public-holidays",
       "titleOriginal": "Notice Regarding Nepal Telecom offices to remain open during Public Holidays",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1218,7 +618,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/18th-agm-nepal-telecom",
       "titleOriginal": "18th AGM - Nepal Telecom",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1228,7 +628,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/international-outgoing-sms",
       "titleOriginal": "International Outgoing SMS",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1238,7 +638,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/notices/corporate-social-responsibility",
       "titleOriginal": "Corporate Social Responsibility",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1248,7 +648,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/post/retirement-main-portal",
       "titleOriginal": "Retirement Notice Portal",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1258,7 +658,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/news-and-updates/anniversary-offer",
       "titleOriginal": "20th Anniversary Offer",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1268,7 +668,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/news-and-updates/20th-anniversary-offer-2080",
       "titleOriginal": "20th Anniversary Offer 2080",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1278,7 +678,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/news-and-updates/16th-agm-nepal-telecom",
       "titleOriginal": "16th AGM - Nepal Telecom",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1288,7 +688,7 @@
       "country": "尼泊尔",
       "url": "https://www.ntc.net.np/news-and-updates/15th-agm-nepal-telecom",
       "titleOriginal": "15th AGM - Nepal Telecom",
-      "observedAt": "2026-12-01T09:06:12.600907+00:00",
+      "observedAt": "2026-12-02T15:47:30.998374+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1298,7 +698,7 @@
       "country": "尼泊尔",
       "url": "https://www.ncell.com.np/en/individual/roaming",
       "titleOriginal": "International Roaming",
-      "observedAt": "2026-12-01T09:06:12.601750+00:00",
+      "observedAt": "2026-12-02T15:47:31.005772+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1308,7 +708,7 @@
       "country": "尼泊尔",
       "url": "https://www.ncell.com.np/en/individual/customer-support",
       "titleOriginal": "Grievance Management",
-      "observedAt": "2026-12-01T09:06:12.601750+00:00",
+      "observedAt": "2026-12-02T15:47:31.005772+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1318,7 +718,7 @@
       "country": "尼泊尔",
       "url": "https://www.ncell.com.np/en/individual/my-number-my-choice/book-number",
       "titleOriginal": "Book Choice Number",
-      "observedAt": "2026-12-01T09:06:12.601750+00:00",
+      "observedAt": "2026-12-02T15:47:31.005772+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1328,7 +728,7 @@
       "country": "尼泊尔",
       "url": "https://www.ncell.com.np/en/individual/packs-and-plans",
       "titleOriginal": "View All Offers",
-      "observedAt": "2026-12-01T09:06:12.601750+00:00",
+      "observedAt": "2026-12-02T15:47:31.005772+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1338,7 +738,7 @@
       "country": "尼泊尔",
       "url": "https://worldlink.com.np/newsletter",
       "titleOriginal": "View Newsletters",
-      "observedAt": "2026-12-01T09:06:12.605380+00:00",
+      "observedAt": "2026-12-02T15:47:31.007627+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1348,7 +748,7 @@
       "country": "尼泊尔",
       "url": "https://worldlink.com.np/newsletter/",
       "titleOriginal": "Our Newsletters",
-      "observedAt": "2026-12-01T09:06:12.605380+00:00",
+      "observedAt": "2026-12-02T15:47:31.007627+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1358,7 +758,7 @@
       "country": "尼泊尔",
       "url": "https://cgnet.com.np/blogs/why-wifi-6-is-the-smart-upgrade-for-modern-homes-in-nepal",
       "titleOriginal": "See For Yourself",
-      "observedAt": "2026-12-01T09:06:16.331125+00:00",
+      "observedAt": "2026-12-02T15:47:34.729625+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1368,7 +768,7 @@
       "country": "尼泊尔",
       "url": "https://cgnet.com.np/blogs/cgnet-winternet",
       "titleOriginal": "See For Yourself",
-      "observedAt": "2026-12-01T09:06:16.331125+00:00",
+      "observedAt": "2026-12-02T15:47:34.729625+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1378,7 +778,7 @@
       "country": "尼泊尔",
       "url": "https://cgnet.com.np/blogs/wi-fi-6-in-nepal",
       "titleOriginal": "See For Yourself",
-      "observedAt": "2026-12-01T09:06:16.331125+00:00",
+      "observedAt": "2026-12-02T15:47:34.729625+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1388,7 +788,7 @@
       "country": "尼泊尔",
       "url": "https://cgnet.com.np/blogs/farewell-to-my-internship-a-journey-of-growth-connections-and-dreams",
       "titleOriginal": "See For Yourself",
-      "observedAt": "2026-12-01T09:06:16.331125+00:00",
+      "observedAt": "2026-12-02T15:47:34.729625+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1398,7 +798,607 @@
       "country": "尼泊尔",
       "url": "https://cgnet.com.np/blogs",
       "titleOriginal": "View more articles",
-      "observedAt": "2026-12-01T09:06:16.331125+00:00",
+      "observedAt": "2026-12-02T15:47:34.729625+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "c2ce734b1aa3a2a734e0",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/telecom-and-internet/",
+      "titleOriginal": "टेलिकम & इन्टरनेट",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "6b0fa01eb5b9fd1d62f1",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/telecom-and-internet/telecommunications-authority/",
+      "titleOriginal": "दूरसञ्चार प्राधिकरण",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "470895852113838e004a",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/glossary/telecom-internet-glossary/",
+      "titleOriginal": "टेलिकम-इन्टरनेट शब्दज्ञान",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "0c3378b045b265c78fa1",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/science-and-technology/",
+      "titleOriginal": "विज्ञान प्रविधि",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "adfc78e64347ac4f52a6",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/telecom-and-internet/nepal-telecom-internet/",
+      "titleOriginal": "नेपाल टेलिकम इन्टरनेट",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "bb720ba06faf63b355cf",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/telecom-and-internet/dishhome-fibernet/",
+      "titleOriginal": "डिशहोम फाइबरनेट",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "364002b6c780fac784c0",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/category/social-media/social-media-misinformation/",
+      "titleOriginal": "सामाजिक सञ्जाल गलत सूचना",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "ebdce0665d6f0186e23d",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/garuda-x-drones-rescue-himalayan-heavy-lift/",
+      "titleOriginal": "रसुवा बाढीमा रातारात ड्रोन बनाएर उद्धारमा खटिएको ‘गरुण एक्स’, अब हिमालका लागि हेभी लिफ्ट ड्रोन बनाउँदै",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "bf86ce726aa80ff5ec0f",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/prabhat-jha-leaves-ibm/",
+      "titleOriginal": "सिलिकन भ्यालीमा ४ स्टार्टअप एक्विजिसनमा सफल प्रभात झा किन छाड्दैछन् आईबीएमको आकर्षक जागिर ?",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "f3e914142c63ecc0f7bc",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/startup-loans-three-percent-interest/",
+      "titleOriginal": "स्टार्टअपले परियोजना धितो राखेर ३ प्रतिशत ब्याजदरमा २० लाखसम्म कर्जा पा‍उने, खुल्यो आवेदन",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "f3bc9302244da735c866",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/google-account-ban-reasons-recovery-methods/",
+      "titleOriginal": "यसकारण ब्यान हुनसक्छ तपाईंको गुगल अकाउन्ट, थाहा पाइराख्नुहोस् जोगाउने र फिर्ता ल्याउने तरिका",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "a434cc7fc9d1150fd840",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/warren-buffett-dies-age-ninety-six/",
+      "titleOriginal": "प्रविधि जगत्‌का दिग्गज लगानीकर्ता वारेन बफेटको ९६ वर्षको उमेरमा निधन",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "0062b899c62e8393c491",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/google-account-recovery-sms/",
+      "titleOriginal": "अब स्वचालित रूपमा लक भएका गुगल अकाउन्ट पुन: खोल्न एसएमएस भेरिफिकेसन प्रयोग गर्न सकिने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "d9ea5d3a741a9d7414ec",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/my-support-app-spyware-confirmed/",
+      "titleOriginal": "६ महिनादेखि एप स्टोरमा सक्रिय रहेको ‘माई सपोर्ट’ एप जासुसी स्पाइवेयर भएको पुष्टि",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "7126d781e3e7e79e81b2",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/honor-nepal-prepares-to-launch-honor-x7e-plus-smartphone/",
+      "titleOriginal": "नेपाली बजारमा 'अनर एक्स७ई प्लस' स्मार्टफोन ल्याउने तयारीमा अनर नेपाल",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "4d0552f4cb2a3fb655ad",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/samsung-galaxy-s27-series-may-copy-iphone-design-and-ai-features-leaks-suggest/",
+      "titleOriginal": "सामसङको ग्यालेक्सी एस२७ सिरिजमा आईफोनको जस्तै डिजाइन र एआई फिचर आउने सङ्केत",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "0368dbd748f3666ab932",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/xiaomi-18-pro-series-launching-in-nepal-this-december/",
+      "titleOriginal": "पछाडिपट्टि छुट्टै डिस्प्ले र २०० मेगापिक्सेल क्यामेरासहित साओमी १८ प्रो सिरिज नेपाल आउँदै",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "5931d19f6290617f4045",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/xiaomi-18-pro-max-to-launch-globally-with-rear-display/",
+      "titleOriginal": "पछाडि पनि डिस्प्ले भएको ‘साओमी १८ प्रो म्याक्स’ सार्वजनिक हुँदै, डुअल २०० एमपी क्यामेरासहित यस्ता छन् फिचर",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "51f620e426a5b655b96f",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/tim-cook-reacts-buffett-death/",
+      "titleOriginal": "अरूले नपत्याउँदा स्टिभ जब्स र एप्पलमाथि भरोसा राख्दै ऐतिहासिक लगानी गरेका बफेटको निधनमा टिम कुकले के भने ?",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "3d996ab707eb0f21c021",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepali-hopes-ttc-pmgc/",
+      "titleOriginal": "होरा ई-स्पोर्ट्स बाहिरिएपछि नेपाली आशा ‘टीटुके’ माथि, आजदेखि पीएमजीसीमा भिड्दै",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "488e67eea82947b3bc1c",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-india-digital-payments-soon/",
+      "titleOriginal": "‘परीक्षण सफल भइसक्यो, केही हप्ताभित्रै भारत जाने नेपालीले डिजिटल भुक्तानी गर्न पाउँछन्’: परराष्ट्रमन्त्री",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "a7a219baa053c6eb0cac",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/attorney-general-website-restored-php-flaw/",
+      "titleOriginal": "पीएचपीमा सुरक्षा कमजोरी देखिएपछि बन्द भएको महान्यायाधिवक्ताको वेबसाइट झन्डै डेढ महिनापछि सञ्चालनमा",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "32b4d2b6cedcc3bb4d52",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/whatsapp-smart-tips-tricks/",
+      "titleOriginal": "ह्वाट्सएप चलाउने स्मार्ट तरिका, थाहा पाइराख्नुहोस् यी टिप्स तथा ट्रिक्स",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "b9a08ad1e1aa0765c353",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/airport-ride-sharing-fare-sting-operation/",
+      "titleOriginal": "विमानस्थलमा राइड शेयरिङका नाममा बढी भाडा असुल्नेविरुद्ध गोप्य अपरेसन सुरु, पहिलो दिनमै १५ जना पक्राउ",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "e20df7752ab16f5c4f8e",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/remove-bg-website-shuts-down-permanently/",
+      "titleOriginal": "ग्राफिक डिजाइनरले वर्षौंदेखि प्रयोग गर्दै आएको Remove.bg वेबसाइट सधैंका लागि बन्द",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "9e7a56f76ccdb24c7531",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/meta-launches-irl-app/",
+      "titleOriginal": "मानिसलाई अनलाइनबाट वास्तविक भेटघाटतर्फ आकर्षित गर्न मेटाले ल्याउँदै नयाँ एप ‘आईआरएल’",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "1586a365862ed8e8bc40",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/shark-tank-nepal-season-two-premiere/",
+      "titleOriginal": "६० करोडको लगानी प्रतिबद्धतासहित आजदेखि प्रसारण हुँदै ‘शार्क ट्याङ्क नेपाल सिजन २’",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "f8412af40a10321552c9",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/e-sports-national-games-debut/",
+      "titleOriginal": "राष्ट्रिय खेलकुदको इतिहासमै पहिलो पटक ई-स्पोर्ट्स समावेश, ई-फुटबल र पब्जी मोबाइलका प्रतिस्पर्धा सुरु",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "a546cf36213551dbdc94",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/kathmandu-uni-spc-project-review/",
+      "titleOriginal": "सुरक्षण मुद्रण केन्द्रका आयोजनाको प्राविधिक मूल्याङ्कन र कानुनी पुनरावलोकन काठमाडौं विश्वविद्यालयले गर्ने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "a5d242cf99ed1442d7d1",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/visually-impaired-lawyer-exam-access/",
+      "titleOriginal": "अधिवक्ता परीक्षामा दृष्टिविहीनलाई पहुँचयुक्त परीक्षा व्यवस्था गर्न माग, सर्वोच्चको कारण देखाऊ आदेश",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "f527aa69e1930ffc19a4",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/pmgc-2026-hora-esports-eliminated/",
+      "titleOriginal": "'पीएमजीसी २०२६' को समूह चरणबाटै बाहिरियो होरा ई-स्पोर्ट्स, अब नेपालको आशा टी-टु-केमा",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "6c1ea46b436d273b1e9f",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/aditya-subedi-forbes-30-under-30/",
+      "titleOriginal": "फोर्ब्सको ‘३० अन्डर ३०’ सूचीमा नेपाली आईटी उद्यमी युवा आदित्य सुवेदी",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "a9cd280babb7cdc7f8a5",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepali-tech-emergency-alerts-singhadurbar/",
+      "titleOriginal": "विपद्को समयमा मोबाइलमा इमर्जेन्सी अलर्ट पठाउने नेपाली प्रविधि सिंहदरबार क्षेत्रमा परीक्षण",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "190b80b40f87a4c02881",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/acc-files-corruption-case-against-seven-including-ex-nepal-telecom-md-sunil-paudel-over-rs-284-million/",
+      "titleOriginal": "१ करोड घुस र १ करोड ८४ लाख नोक्सानी गरेको अभियोगमा टेलिकमका पूर्वएमडी पौडेलसहित ७ विरुद्ध भ्रष्टाचार मुद्दा दायर",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "920fd3b4c81664ad1c43",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/ncell-shuts-down-3g-in-kathmandu-valley-plans-full-nationwide-phase-out-by-early-january/",
+      "titleOriginal": "काठमाडौं उपत्यकामा एनसेलको थ्रीजी सेवा बन्द, पुस २ भित्र देशभर विस्थापित गरिने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "2119e9874d7f36a07cde",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-telecom-service-disrupted-nationwide-for-15-minutes-on-monday/",
+      "titleOriginal": "प्राविधिक समस्याका कारण सोमबार देशभर १५ मिनेटसम्म अवरुद्ध भयो नेपाल टेलिकमको सेवा",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "71962425731463fa74b0",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-telecom-mobile-network-and-internet-problems-minister-demands-report/",
+      "titleOriginal": "मोबाइलमा फोन नलाग्ने र इन्टरनेट नचल्ने समस्या किन ? नेपाल टेलिकमसँग सञ्चारमन्त्रीले मागे हिसाबकिताब",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "d0b28ad902c454d256ea",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nta-warns-9-isps-including-subisu-over-unpaid-dues/",
+      "titleOriginal": "बक्यौता असुल्न दूरसञ्चार प्राधिकरण आक्रामक, सुबिसुसहित थप ९ आईएसपीलाई पनि १५ दिने अल्टिमेटम",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "767dedd64fd24892479a",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-telecom-to-build-1600-new-towers-across-country-within-18-months/",
+      "titleOriginal": "देशभर नेपाल टेलिकमका १,६०० नयाँ टेलिफोन टावर थपिँदै, डेढ वर्षभित्र काम सक्ने लक्ष्य",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "ecf09b66ec278be456d7",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/ai-plagiarism-challenge-supreme-court-tu-regulation/",
+      "titleOriginal": "एआई प्रयोगलाई स्वतः प्लेजरिज्म ठहर गर्ने टीयूको नियमविरुद्ध सर्वोच्चमा रिट",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "03cc44cf2deb446b0e7e",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-telecom-net-profit-rises-37-percent-first-quarter-182-crore/",
+      "titleOriginal": "नेपाल टेलिकमको खुद नाफा ३७ प्रतिशत बढीले वृद्धि, तीन महिनामै कमायो १ अर्ब ८२ करोड रुपैयाँ",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "4fefed3615b9cdbbe65c",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/vianet-launches-same-day-internet-problem-fix-service/",
+      "titleOriginal": "भायानेटले ल्यायो ‘आजको Problem, आजै Fix’ सेवा, साँझ ५ बजेअघि दर्ता समस्या सोही दिन समाधान गरिने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "ef1ad25f93f1d1327cf2",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/software-export-vat-refund/",
+      "titleOriginal": "सफ्टवेयर निर्यातको भ्याट एक सातामै फिर्ता हुने, आईटी कम्पनीलाई विदेशमा लगानी खुला",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "e0b4730dfe2f1282db62",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/study-to-assess-drones-satellites-and-ai-used-in-nepal-flood-response/",
+      "titleOriginal": "बाढी प्रतिकार्यमा प्रयोग भएका ड्रोन, स्याटलाइटदेखि एआईसम्मको प्रभावकारिता अध्ययन हुँदै",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "6edeaebc9fa77e14f5e4",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-police-warn-staff-against-leaking-criminal-investigation-records/",
+      "titleOriginal": "अनुसन्धानका गोप्य सूचना तथा विद्युतीय अभिलेख चुहावट नगर्न आफ्नै कर्मचारीलाई प्रहरीको चेतावनी",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "91efc460df327e9def31",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/nepal-television-satellite-bandwidth-procurement-under-scrutiny-over-irregularities/",
+      "titleOriginal": "नेपाल टेलिभिजनको स्याटलाइट ब्याण्डविथ खरिदमा साढे २० करोड हिनामिना भएको छानबिन समितिको निष्कर्ष",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "cd7c8c0403a6894fb170",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/trekking-gadgets-you-should-pack-for-a-safe-and-comfortable-hike/",
+      "titleOriginal": "साथीहरूसँग ट्रेकिङ जाँदै हुनुहुन्छ ? झोलामा यी सामान छुटाउनुभयो भने पछुतो पर्ला !",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "d216091011c1271f5349",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/jpeg-png-raw-tiff-webp-avif-image-formats-explained/",
+      "titleOriginal": "तपाईं PNG र JPEG गलत रूपमा त प्रयोग गरिरहनु भएको छैन ? यस्तो छ सही फोटो फर्म्याट छान्ने तरिका",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "c5d952cfc3838cdda519",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/online-bus-ticket-booking-for-dashain-travel/",
+      "titleOriginal": "दसैँको बस टिकट लिन काउन्टर धाइरहनु पर्दैन, यी हुन् अनलाइनबाटै काट्ने सहज माध्यम",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "7b32280e227bbbbffe43",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/how-to-make-dollar-card-from-nepali-banks/",
+      "titleOriginal": "नेपाली बैंकहरूबाट डलर कार्ड कसरी बनाउने, अनि के-के चाहिन्छ कागजात ?",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "ef3bcc65047b5bd0a492",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/how-to-update-national-id-in-esewa-and-khalti/",
+      "titleOriginal": "डिजिटल वालेट इसेवा र खल्तीमा यसरी अपडेट गर्नुहोस् राष्ट्रिय परिचयपत्र",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "0bbe5d3d99e49b028cfe",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/rasuwa-flood-vehicle-property-damage-online-registration/",
+      "titleOriginal": "रसुवा बाढीबाट भएको सवारी तथा सम्पत्तिको क्षति विवरण अनलाइनबाटै संकलन गरिँदै, यस्तो छ दर्ता प्रक्रिया",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "b7cb1fbe30a713c47c3a",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/windows-11-storage-cleanup-performance-tips/",
+      "titleOriginal": "थर्ड-पार्टी एप बिना विन्डोज कम्प्युटरको स्टोरेज खाली गर्ने र पर्फर्मेन्स बढाउने सजिलो तरिका",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "184e6b7427afd02bdd26",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/things-to-consider-before-buying-induction-cooker/",
+      "titleOriginal": "ग्यास अभावसँग जुध्न इन्डक्सन चुल्हो किन्ने सोच्दै हुनुहुन्छ ? यस्ता छन् ध्यान दिनैपर्ने कुरा",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "363a0286923b2fe1d30d",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/epf-starts-vehicle-loans-up-to-rs-45-million-for-evs/",
+      "titleOriginal": "सवारी किन्न सञ्चय कोषले दिन थाल्यो सापटी, ईभीमा ४५ लाख र इन्धन गाडीमा ४० लाखसम्म पाइने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "eca7b6158f95618f9c6d",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/tesla-roadster-2-flying-car-rocket-technology-flight-approval-price-uncertainty/",
+      "titleOriginal": "एलन मस्कले देखाए उड्ने र उल्टो गुड्ने कारको स्टन्ट, कहिले आउला बजारमा अनि मूल्य कति ?",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "e80d8e7271a58487945e",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/electric-vehicles-cannot-charge-same-fare-as-diesel-buses-nepal/",
+      "titleOriginal": "दसैँमा घर फर्किने यात्रुलाई राहत, डिजेल गाडीभन्दा ईभी बसको भाडा १७ प्रतिशतसम्म सस्तो",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "d97165a34ea7e59c6dd3",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/dashain-travel-helpdesks-in-15-locations-in-kathmandu/",
+      "titleOriginal": "दसैँमा यात्रु सहजताका लागि काठमाडौंका १५ स्थानमा हेल्पडेस्क, बसपार्क क्षेत्रको नेटवर्क सुधार्न टेलिकम र एनसेललाई पत्राचार गरिने",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "e17bbbf5d600ff98a6b4",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/hyundai-ioniq-4-and-ioniq-7-ev/",
+      "titleOriginal": "नयाँ ईभी आयोनिक ४ र आयोनिक ७ सार्वजनिक गर्दै हुन्डाई, कति छ नेपाली बजारमा आउने सम्भावना ?",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "164c3aa1609d581ed029",
+      "sourceId": "np-techpana",
+      "country": "尼泊尔",
+      "url": "https://www.techpana.com/ne/articles/shacman-x5000e-electric-tractor-dump-truck-nepal/",
+      "titleOriginal": "औद्योगिक ढुवानी र निर्माण क्षेत्रलाई लक्षित गरी नेपाल आउँदै स्याकम्यानका विद्युतीय ट्र्याक्टर र डम्प ट्रक",
+      "observedAt": "2026-12-02T15:47:35.041785+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1408,7 +1408,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/category/province-technology/",
       "titleOriginal": "प्रदेशमा प्रविधि",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1418,7 +1418,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/entrepreneurial-practice-in-nepal--ai-company-in/",
       "titleOriginal": "नेपालमा उद्यमको अभ्यास, अमेरिकामा एआई कम्पनी : १९ वर्षमै फोर्ब्सको सूचीमा आदित्य",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1428,7 +1428,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/best-5-public-in-4-categories-of/",
       "titleOriginal": "आइसिटी अवार्ड २०२६ को ४ विधामा उत्कृष्ट ५ सार्वजनिक, आजदेखि पब्लिक भोटिङ सुरू",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1438,7 +1438,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/the-best-5-social-innovations-of-icity/",
       "titleOriginal": "आइसिटी अवार्ड २०२६ का उत्कृष्ट ५ सोसल इन्नोभेसन सार्वजनिक, यी हुन् छनौटमा परेका परियोजना",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1448,7 +1448,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/tech-leaders-of-the-future--these-are/",
       "titleOriginal": "भविष्यका प्रविधि नेतृत्वकर्ता : यी हुन् आइसिटी अवार्ड २०२६ का उत्कृष्ट ५ राइजिङ स्टार",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1458,7 +1458,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/these-are-the-best-5-startups-of-ictaward-2026/",
       "titleOriginal": "यस्ता छन् आइसिटी अवार्ड २०२६ का उत्कृष्ट ५ स्टार्टअप",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1468,7 +1468,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/from-overflowing-tank-concerns-to-smart-home/",
       "titleOriginal": "ओभरफ्लो ट्याङ्कीको चिन्ताबाट स्मार्ट घरको अवधारणासम्म: ‘Suraksha360’ मार्फत रोनितको नवप्रवर्तन यात्रा",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1478,87 +1478,67 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/nepal-s-collaboration-with-india--from-creating-an/",
       "titleOriginal": "नेपाली भाषाको एआई मोडल बनाउनेदेखि पोखरामा डिजिटल हब स्थापनासम्म, भारतसँग नेपालको सहकार्य",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "7939532e5a0520c53b8e",
+      "id": "30b6d493fc9b42b6fd55",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/problems-using-google-s-artificial-intelligence-membership--including/",
-      "titleOriginal": "गुगलको कृत्रिम बुद्धिमत्ता सदस्यता प्रयोग गर्दा समस्या, डेभलपरका जिमेल र गुगल ड्राइभसमेत बन्द",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/parents-sue-google-for-trying-to-use/",
+      "titleOriginal": "विद्यालयमा जेमिनी एआई प्रयोग गराउन खोजेको आरोपमा गुगलविरुद्ध अभिभावकको मुद्दा",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "3becbb958d0d19ceecef",
+      "id": "4fc2bf1349dd868b3edf",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/to-send-remittances-through-jme--funds-can/",
-      "titleOriginal": "जेएमईमार्फत रेमिट्यान्स पठाउन अब जापानका २८ हजारभन्दा बढी एटीएमबाटै रकम जम्मा गर्न सकिने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/an-international-conference-focusing-on-climate-change/",
+      "titleOriginal": "नेपालगञ्जमा जलवायु परिवर्तन र प्रविधिमा केन्द्रित अन्तर्राष्ट्रिय सम्मेलन हुँदै",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "9a653bcb6fe119d9fd81",
+      "id": "ce8278f60b3b4797c88b",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/pinnacle-founders-forum-2026-is-being-organized/",
-      "titleOriginal": "नेपालमा ‘पिनाकल फाउन्डर्स फोरम २०२६’ आयोजना हुँदै",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/by-winning-the-title-of-sustainability-world/",
+      "titleOriginal": "सस्टेनेबिलिटी वर्ल्ड कपको उपाधि जित्दै नेपालले रच्यो इतिहास, बन्यो विजेता",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "007994e8843c95dd7139",
+      "id": "b98e7907eec28decc3b4",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/caught-in-controversy--google-s-data-center-in/",
-      "titleOriginal": "विवादमा फस्यो गुगलको बेल्जियमस्थित डाटा सेन्टर, निर्माण कार्य रोकियो",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/a-workshop-on-ai-based-entrepreneurship-and-career/",
+      "titleOriginal": "टीकापुरमा एआईमा आधारित उद्यमशीलता र करियर अवसरबारे कार्यशाला सम्पन्न",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "4675e4e04ccba7ad6615",
+      "id": "58238569577c4a09f39d",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/what-is--slopaganda--which-oxford-announced-as/",
-      "titleOriginal": "‘स्लोपागान्डा’ के हो, जसलाई अक्सफोर्डले घोषणा गर्‍यो सन् २०२६ को वर्ष शब्द ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/prabhu-bank-has-launched-a-virtual-credit/",
+      "titleOriginal": "प्रभु बैंकले सुरु गर्‍यो भर्चुअल क्रेडिट कार्ड सेवा, फोनपे क्यूआरबाटै भुक्तानी गर्न सकिने",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "a2e80609d167388c73e1",
+      "id": "be5376ebfbc52c6bdbd8",
       "sourceId": "np-ictsamachar",
       "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/in-five-days--the-youth-of-pokhara/",
-      "titleOriginal": "पाँच दिनमै एआईको सहयोगमा पोखराका युवाले बनाए आफ्नै सफ्टवेयर",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "34b622ebe2cd50a19258",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/nagarjuna-municipality-will-provide-free-digital-marketing/",
-      "titleOriginal": "नागार्जुन नगरपालिकाले नि:शुल्क डिजिटल मार्केटिङ तालिम दिने, मंसिर २१ सम्म आवेदन दिन सकिने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "9eb20d9e243a8a48af93",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/now-you-can-send-animated-stickers-with/",
-      "titleOriginal": "अब ह्वाट्सएपमा आवाजसहितका एनिमेटेड स्टिकर पठाउन सकिने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "url": "https://ictsamachar.com/news/amazon-s-new-tool-to-create-ai-from/",
+      "titleOriginal": "एआईबाट डकुमेन्टदेखि प्रेजेन्टेसनसम्म बनाउन अमेजनको नयाँ टुल, माइक्रोसफ्ट-गुगललाई चुनौती",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1568,97 +1548,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/kathmandu-university-teaching--health-informatics--for-digital/",
       "titleOriginal": "स्वास्थ्य सेवामा डिजिटल क्रान्तिका लागि काठमाडौं विश्वविद्यालयले पढाउँदै ‘हेल्थ इन्फर्मेटिक्स’",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "264c0115911531662328",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/vivo-y6k-launched-with-13-megapixel-camera/",
-      "titleOriginal": "१३ मेगापिक्सेलको क्यामरा र ६५०० एमएएच ब्याट्रीसहित ‘भिभो वाई६के’ सार्वजनिक",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "0d63e7e438fd29096b38",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/problems-with-apple-s-new-foldable-phone-raise/",
-      "titleOriginal": "एप्पलको नयाँ फोल्डेबल फोनमा समस्या, हिन्ज प्रणालीमाथि उठ्यो प्रश्न",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "27dee2edec02ea58c8c0",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/samsung-galaxy-a17-5g-now-on-24/",
-      "titleOriginal": "सामसङ ग्यालेक्सी ए१७ फाइभजी अब २४ महिनाको किस्ताबन्दीमा",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "591e6c138d8c5fc8a032",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/vivo-s--festive-share--campaign--up-to-10-000/",
-      "titleOriginal": "भिभोको ‘फेस्टिभ सेयर’ अभियान : १० हजारसम्मको छुट र थाइल्यान्ड भ्रमणको अवसर",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "9e0ed17c918a3e024636",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/samsung-galaxy-s26-fe-launched--24-months/",
-      "titleOriginal": "सामसङ ग्यालेक्सी एस२६ एफई सार्वजनिक, २४ महिनाको ईएमआई र ६ महिना गुगल एआई प्रो नि:शुल्क",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "957ec89b356a6bb0c98b",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/-galaxy-a08-lte--released-by-samsung-nepal-/",
-      "titleOriginal": "सामसङ नेपालद्वारा 'ग्यालेक्सी ए०८ एलटीई' सार्वजनिक, एआई फिचरसहित ६ वर्षको सफ्टवेयर सपोर्ट",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "b6a36e35fb19eefefa26",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/the-cover-layer-of-the-iphone-duo-s/",
-      "titleOriginal": "आईफोन डुओको फोल्डेबल डिस्प्लेको कभर लेयर फेर्न सकिने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "3fb2ea294e56e5751764",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/samsung--galaxy-s26-fe--released-in-nepali/",
-      "titleOriginal": "सामसङ ‘ग्यालेक्सी एस२६ एफई’ नेपाली बजारमा सार्वजनिक",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "5d1aa592dd991d09b2e7",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/ncell-s-3g-service-stopped-in-kathmandu-valley/",
-      "titleOriginal": "काठमाडौं उपत्यकामा आजबाट एनसेलको थ्रीजी सेवा बन्द, फोरजीमा अपग्रेड हुन आग्रह",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1668,7 +1558,107 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/the-service-of-nepal-telecom-was-stopped/",
       "titleOriginal": "प्राविधिक समस्याले १५ मिनेट ठप्प भयो नेपाल टेलिकमको सेवा",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "3ab85c9aa122aedc5d77",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/technologies-from-drones-to-ai-used-in/",
+      "titleOriginal": "बाढी प्रतिकार्यमा प्रयोग भएका ड्रोनदेखि एआईसम्मका प्रविधिको राष्ट्रिय अभिलेखीकरण गरिँदै",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "264c0115911531662328",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/vivo-y6k-launched-with-13-megapixel-camera/",
+      "titleOriginal": "१३ मेगापिक्सेलको क्यामरा र ६५०० एमएएच ब्याट्रीसहित ‘भिभो वाई६के’ सार्वजनिक",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "0d63e7e438fd29096b38",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/problems-with-apple-s-new-foldable-phone-raise/",
+      "titleOriginal": "एप्पलको नयाँ फोल्डेबल फोनमा समस्या, हिन्ज प्रणालीमाथि उठ्यो प्रश्न",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "27dee2edec02ea58c8c0",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/samsung-galaxy-a17-5g-now-on-24/",
+      "titleOriginal": "सामसङ ग्यालेक्सी ए१७ फाइभजी अब २४ महिनाको किस्ताबन्दीमा",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "591e6c138d8c5fc8a032",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/vivo-s--festive-share--campaign--up-to-10-000/",
+      "titleOriginal": "भिभोको ‘फेस्टिभ सेयर’ अभियान : १० हजारसम्मको छुट र थाइल्यान्ड भ्रमणको अवसर",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "9e0ed17c918a3e024636",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/samsung-galaxy-s26-fe-launched--24-months/",
+      "titleOriginal": "सामसङ ग्यालेक्सी एस२६ एफई सार्वजनिक, २४ महिनाको ईएमआई र ६ महिना गुगल एआई प्रो नि:शुल्क",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "957ec89b356a6bb0c98b",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/-galaxy-a08-lte--released-by-samsung-nepal-/",
+      "titleOriginal": "सामसङ नेपालद्वारा 'ग्यालेक्सी ए०८ एलटीई' सार्वजनिक, एआई फिचरसहित ६ वर्षको सफ्टवेयर सपोर्ट",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "b6a36e35fb19eefefa26",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/the-cover-layer-of-the-iphone-duo-s/",
+      "titleOriginal": "आईफोन डुओको फोल्डेबल डिस्प्लेको कभर लेयर फेर्न सकिने",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "3fb2ea294e56e5751764",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/samsung--galaxy-s26-fe--released-in-nepali/",
+      "titleOriginal": "सामसङ ‘ग्यालेक्सी एस२६ एफई’ नेपाली बजारमा सार्वजनिक",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "5d1aa592dd991d09b2e7",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/ncell-s-3g-service-stopped-in-kathmandu-valley/",
+      "titleOriginal": "काठमाडौं उपत्यकामा आजबाट एनसेलको थ्रीजी सेवा बन्द, फोरजीमा अपग्रेड हुन आग्रह",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1678,7 +1668,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/demand-for-nt-fiber-increasing--technical-preparation/",
       "titleOriginal": "एनटी फाइबरको माग बढ्दो, टेलिकमद्वारा प्राविधिक तयारी तीव्र",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1688,7 +1678,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/new-arrangement-for-nepal-telecom-customers-in/",
       "titleOriginal": "नेपाल टेलिकमका ग्राहकलाई अन्तर्राष्ट्रिय कलमा नयाँ व्यवस्था, ६० देशमा पल्स दर परिवर्तन",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1698,7 +1688,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/no-penalty-or-interest-will-be-charged/",
       "titleOriginal": "मंसिर मसान्तसम्म बक्यौता बुझाए दूरसञ्चार सेवा प्रदायकलाई जरिवाना र ब्याज नलाग्ने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1708,7 +1698,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/ncell-is-shutting-down-3g-service-completely/",
       "titleOriginal": "एनसेलले एक महिनाभित्रै थ्रीजी सेवा पूर्ण रूपमा बन्द गर्दै, ग्राहकलाई भोल्टे सेवा लिन आग्रह",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1718,7 +1708,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/authority-s-instructions-to-internet-service-providers-to/",
       "titleOriginal": "१० दिनभित्र कर दाखिलाको हिसाब बुझाउन इन्टरनेट सेवा प्रदायकलाई प्राधिकरणको निर्देशन",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1728,7 +1718,27 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/vianet-introduced--today-s-problem--today-s-fix--service/",
       "titleOriginal": "भायानेटले ल्यायो ‘आजको प्रब्लम, आजै फिक्स’ सेवा",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "dca22efee960d351462d",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/you-can-ask-questions-to-ai-on/",
+      "titleOriginal": "युट्युब लाइभमै एआईसँग प्रश्न सोध्न र तत्काल जवाफ पाउन सकिने",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "7939532e5a0520c53b8e",
+      "sourceId": "np-ictsamachar",
+      "country": "尼泊尔",
+      "url": "https://ictsamachar.com/news/problems-using-google-s-artificial-intelligence-membership--including/",
+      "titleOriginal": "गुगलको कृत्रिम बुद्धिमत्ता सदस्यता प्रयोग गर्दा समस्या, डेभलपरका जिमेल र गुगल ड्राइभसमेत बन्द",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1738,7 +1748,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/now-chatgpt-will-run-your-android-phone-/",
       "titleOriginal": "अब च्याटजीपीटीले नै चलाउनेछ तपाईंको एन्ड्रोइड फोन, कल गर्ने र मेसेज पठाउनेसम्मको सुविधा आउँदै",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1748,7 +1758,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/chatgpt-s-chat-and-work-features-in-one/",
       "titleOriginal": "च्याटजीपीटीको च्याट र वर्क सुविधा एकै प्रणालीमा, प्रयोग सीमा घट्न सक्ने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1758,17 +1768,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/efforts-to-control-killer-robots-and-drones/",
       "titleOriginal": "एआईबाट चल्ने हतियार नियन्त्रण गर्ने अन्तर्राष्ट्रिय प्रयासमा फेरि अवरोध",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "f82f514eae262111b1ba",
-      "sourceId": "np-ictsamachar",
-      "country": "尼泊尔",
-      "url": "https://ictsamachar.com/news/can-ai-give-health-advice-like-a/",
-      "titleOriginal": "के एआईले दिन सक्छ चिकित्सकले जस्तै स्वास्थ्य सुझाव ? अध्ययन गर्दै एप्पल",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1778,7 +1778,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/11794/",
       "titleOriginal": "आईओटीका लागि ८ सय मेगाहर्ज ब्याण्डको फ्रिक्वेन्सी निःशुल्क छुट्याउने समितिको निर्णय",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1788,7 +1788,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/11143/",
       "titleOriginal": "अर्बन बगैँचाः अब आईओटीमार्फत अटोमेट हुन्छ हावामा हुने खेती",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1798,7 +1798,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/10080/",
       "titleOriginal": "आईओटी डिभाइसमा सेक्युरिटीको समस्या",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1808,7 +1808,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/9368/",
       "titleOriginal": "नेपाल आईओटी च्यालेन्ज सम्पन्न, ‘फ्लोड प्रेडिक्सन सिस्टम’ले जित्यो प्रथम पुरस्कार",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1818,7 +1818,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/9344/",
       "titleOriginal": "आईओटी र एमटुएम सेवालाई नियमन गर्दै दूरसञ्चार प्राधिकरण, यस्तो छ मस्यौदा",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1828,7 +1828,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/13122/",
       "titleOriginal": "एआर/भीआरमा काम गर्दै एप्पल",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1838,7 +1838,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/9913/",
       "titleOriginal": "अबको भविष्यः मेटाभर्स",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1848,7 +1848,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/9559/",
       "titleOriginal": "प्रेसिडेन्सियल आइटी कन्क्लेभ शुरू, आईटी करियर, एआई र मेटाभर्स बारे छलफल हुँदै",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1858,7 +1858,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/5823/",
       "titleOriginal": "ह्वावेले जारी गर्‍यो एआर ह्वाइट पेपर",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1868,7 +1868,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/3443/",
       "titleOriginal": "गूगल म्यापमा आयो नयाँ एआर टूल",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1878,7 +1878,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/anthropic-signs--35-billion-deal-with-lambda/",
       "titleOriginal": "एन्थ्रोपिकले क्लाउड कम्प्युटिङका लागि ल्याम्ब्डासँग गर्‍यो ३५ अर्ब डलरको सम्झौता",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1888,7 +1888,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/launch-of--yaticloud-ai--service-with-the-slogan/",
       "titleOriginal": "‘नेपालको आफ्नै एआई इन्फ्रास्ट्रक्चर’ नारासहित ‘यतिक्लाउड डट एआई’ सेवाको शुभारम्भ",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1898,7 +1898,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/13044/",
       "titleOriginal": "किन आवश्यक छ क्लाउड कम्प्युटिङ ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1908,7 +1908,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/2418/",
       "titleOriginal": "अलिबाबा क्लाउडले आगामी ३ वर्षमा २८ बिलियन डलर पूर्वाधारमा लगानी गर्ने",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1918,7 +1918,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/1182/",
       "titleOriginal": "क्लाउड स्टोरेजका लागि माइक्रोसफ्ट आजुर : कस्ता छन् विशेषता ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1928,7 +1928,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/bhutan-is-investing-in-bitcoin-to-build-a-new-city-plans-to-create-a-new-economic-center/",
       "titleOriginal": "नयाँ शहर बनाउन बिटक्वाइन लगानी गर्दैछ भुटान, नयाँ आर्थिक केन्द्र बनाउने योजना",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1938,7 +1938,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/14530/",
       "titleOriginal": "क्यान महासंघको आयोजनामा भदौ ३१ गते ‘नेपाल ब्लकचेन कन्क्लेभ’ आयोजना हुँदै",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1948,7 +1948,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/13984/",
       "titleOriginal": "ब्लकचेन मिटअप सम्पन्न, ब्लकचेन प्रविधि बारे छलफल",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1958,7 +1958,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/13077/",
       "titleOriginal": "किन आवश्यक छ ब्लकचेन प्रविधि ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1968,7 +1968,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/8989/",
       "titleOriginal": "के हो ब्लकचेन प्रविधि ? के के छन् यसका फाइदा ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1978,7 +1978,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/digital-signature-of-the-face--how-does/",
       "titleOriginal": "अनुहारको डिजिटल सिग्नेचर : एआईले आइ स्पेसिङ, नोज शेप र फेसियल ज्यामितिलाई कसरी बायोमेट्रिक डेटामा बदल्छ ?",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1988,7 +1988,7 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/openai-s--deployment-company--creates-a-wave-in/",
       "titleOriginal": "ओपनएआईको ‘डिप्लोयमेन्ट कम्पनी’ले आउटसोर्सिङ बजारमा तरंग, नेपालजस्ता सेवा-आधारित अर्थतन्त्रमा पनि नयाँ दबाब",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -1998,7 +1998,27 @@
       "country": "尼泊尔",
       "url": "https://ictsamachar.com/news/intel-s-new-update-that-fixes-the-problem/",
       "titleOriginal": "ब्लुटुथ अडियोमा देखिने समस्या हटाउने इन्टेलको नयाँ अपडेट, प्रयोगकर्तामा उत्साह",
-      "observedAt": "2026-12-01T09:06:17.079001+00:00",
+      "observedAt": "2026-12-02T15:47:35.635455+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "d4fcc95d461c244037f8",
+      "sourceId": "np-gadgetbyte",
+      "country": "尼泊尔",
+      "url": "https://www.gadgetbytenepal.com/samsung-ncell-galaxy-collaboration-nepal/",
+      "titleOriginal": "Samsung and Ncell join hands to make Galaxy smartphones more accessible in Nepal! From a 2G-to-4G upgrade campaign to a new app-based trade-in system, here's what the partnership means for customers.",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "9cb74d3245fbdb23f449",
+      "sourceId": "np-gadgetbyte",
+      "country": "尼泊尔",
+      "url": "https://www.gadgetbytenepal.com/meta-muse-charm-price-in-nepal/",
+      "titleOriginal": "Meta Muse Charm goes on sale in the US with a 2-inch OLED display and 5G!",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2008,17 +2028,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/redmi-17-5g-price-in-nepal/",
       "titleOriginal": "Redmi 17 5G Gets More Expensive in Nepal!",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "d4fcc95d461c244037f8",
-      "sourceId": "np-gadgetbyte",
-      "country": "尼泊尔",
-      "url": "https://www.gadgetbytenepal.com/samsung-ncell-galaxy-collaboration-nepal/",
-      "titleOriginal": "Samsung and Ncell join hands to make Galaxy smartphones more accessible in Nepal!",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2028,7 +2038,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/redmi-note-18-5g-rumors/",
       "titleOriginal": "Redmi Note 18 5G could arrive as a bigger-battery version of Note 17 5G!",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2038,7 +2048,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/samsung-galaxy-a18-5g-bluetooth-certification/",
       "titleOriginal": "Samsung Galaxy A18 5G gets Bluetooth SIG certification ahead of launch!",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2048,7 +2058,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/oneplus-16-review/",
       "titleOriginal": "OnePlus 16 First Impressions: Impressive Upgrades, But at What Cost?",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2058,7 +2068,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/vivo-x500-pro-max-review/",
       "titleOriginal": "Vivo X500 Pro Max First Impressions: Is this the ultimate camera phone?",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2068,7 +2078,7 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/oppo-find-x10-pro-max-first-impressions/",
       "titleOriginal": "Oppo Find X10 Pro Max First Impressions: A Phone or a Camera?",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2078,17 +2088,17 @@
       "country": "尼泊尔",
       "url": "https://www.gadgetbytenepal.com/xiaomi-18-pro-max-first-impression/",
       "titleOriginal": "Xiaomi 18 Pro Max First Impressions: Cameras Steal the Show!",
-      "observedAt": "2026-12-01T09:06:17.272629+00:00",
+      "observedAt": "2026-12-02T15:47:35.805595+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
     {
-      "id": "5687c5e85217faa39de1",
+      "id": "73c80b48236f67c1c95b",
       "sourceId": "np-nepalitelecom",
       "country": "尼泊尔",
-      "url": "https://www.nepalitelecom.com/2026/11/ncell-shuts-down-3g-in-kathmandu-valley.html",
-      "titleOriginal": "Ncell Shuts Down 3G Network in Kathmandu Valley",
-      "observedAt": "2026-12-01T09:06:17.349766+00:00",
+      "url": "https://www.nepalitelecom.com/2026/12/nepal-leads-region-in-data-use-global-5g-subscriptions-surpass-3-4-billion-ericsson-report.html",
+      "titleOriginal": "Nepal big in regional data use, global 5G subscriptions surpass 3.4 billion: Ericsson report",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2098,7 +2108,7 @@
       "country": "尼泊尔",
       "url": "https://www.nepalitelecom.com/how-to-keep-your-nepali-sim-number-for-life-ntc-ncell",
       "titleOriginal": "How to Keep Your Nepali SIM Number for Life (NTC & Ncell)",
-      "observedAt": "2026-12-01T09:06:17.349766+00:00",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2108,7 +2118,7 @@
       "country": "尼泊尔",
       "url": "https://www.nepalitelecom.com/2019/11/latest-ncell-data-pack.html",
       "titleOriginal": "Latest Ncell Data Packs With Volume, Price, and Code in 2026",
-      "observedAt": "2026-12-01T09:06:17.349766+00:00",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2118,7 +2128,7 @@
       "country": "尼泊尔",
       "url": "https://www.nepalitelecom.com/5g-in-nepal",
       "titleOriginal": "5G in Nepal | Features, Spectrum, Availability, Compatible Devices [2026]",
-      "observedAt": "2026-12-01T09:06:17.349766+00:00",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2128,7 +2138,17 @@
       "country": "尼泊尔",
       "url": "https://www.nepalitelecom.com/2018/05/2g-3g-4g-mobile-network-explained.html",
       "titleOriginal": "2G, 3G, 4G and 5G Mobile Networks Explained: A Simple Guide [2026]",
-      "observedAt": "2026-12-01T09:06:17.349766+00:00",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "5687c5e85217faa39de1",
+      "sourceId": "np-nepalitelecom",
+      "country": "尼泊尔",
+      "url": "https://www.nepalitelecom.com/2026/11/ncell-shuts-down-3g-in-kathmandu-valley.html",
+      "titleOriginal": "Ncell Shuts Down 3G Network in Kathmandu Valley",
+      "observedAt": "2026-12-02T15:47:35.939343+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2138,7 +2158,17 @@
       "country": "尼泊尔",
       "url": "https://ictbyte.com/image-size-reducer-compress-image/",
       "titleOriginal": "Image Size Reducer",
-      "observedAt": "2026-12-01T09:06:17.459323+00:00",
+      "observedAt": "2026-12-02T15:47:36.072605+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "c3e089c6818bcb11cb3d",
+      "sourceId": "np-kathmandupost",
+      "country": "尼泊尔",
+      "url": "https://kathmandupost.com/politics/2026/12/02/four-contenders-emerge-for-rpp-presidency-as-rivals-seek-to-block-lingden-s-re-election",
+      "titleOriginal": "Four contenders emerge for RPP presidency as rivals seek to block Lingden’s re-election",
+      "observedAt": "2026-12-02T15:47:36.521457+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2148,7 +2178,7 @@
       "country": "尼泊尔",
       "url": "https://kathmandupost.com/climate-environment/2026/11/17/nepali-youth-press-cop31-presidency-for-grants-to-rebuild-after-disasters",
       "titleOriginal": "Nepali youth press COP31 presidency for grants to rebuild after disasters",
-      "observedAt": "2026-12-01T09:06:17.644700+00:00",
+      "observedAt": "2026-12-02T15:47:36.521457+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2158,7 +2188,7 @@
       "country": "尼泊尔",
       "url": "https://www.nrb.org.np/category/domestic-tenders/",
       "titleOriginal": "Domestic Tenders",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2168,7 +2198,7 @@
       "country": "尼泊尔",
       "url": "https://www.nrb.org.np/category/nepal-rastra-bank-news/?department=ofg",
       "titleOriginal": "NRB Quarterly news",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2178,7 +2208,17 @@
       "country": "尼泊尔",
       "url": "https://www.nrb.org.np/contents/uploads/2022/08/FXMD-Notice-2_207980_Cryptocurrecy.pdf",
       "titleOriginal": "Virtual Currency/Cryptocurrency, Network Marketing तथा Hyper Fund कारोबार गैरकानूनी रहेको सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "06a6e414953a50ce00a5",
+      "sourceId": "np-nrb",
+      "country": "尼泊尔",
+      "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ac-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
+      "titleOriginal": "मङ्सिर १६ गते रु.३० अर्बको १ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2188,7 +2228,7 @@
       "country": "尼泊尔",
       "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%aa-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/",
       "titleOriginal": "मङ्सिर १४ गते रु.३० अर्बको २ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2198,17 +2238,7 @@
       "country": "尼泊尔",
       "url": "https://www.nrb.org.np/bfr/%e0%a4%b8%e0%a5%82%e0%a4%9a%e0%a4%a8%e0%a4%be-%e0%a4%a8%e0%a4%82-%e0%a5%a7%e0%a5%a8-%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%ad%e0%a4%a8%e0%a5%8d%e0%a4%b8%e0%a4%be%e0%a4%b0/",
       "titleOriginal": "सूचना नं. १२/०८३ –८४ : भन्सार जाँचपास गर्ने प्रयोजनको लागि आवश्यक बैंकिङ सेवा सुचारु गर्ने सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
-      "publishedAt": null,
-      "status": "date-and-content-unverified"
-    },
-    {
-      "id": "abd45b3649d3404e789a",
-      "sourceId": "np-nrb",
-      "country": "尼泊尔",
-      "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%82%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%a7-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%ac/",
-      "titleOriginal": "मंसिर ११ गते रु.४० अर्बको ६१ दिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
-      "observedAt": "2026-12-01T09:06:19.300218+00:00",
+      "observedAt": "2026-12-02T15:47:38.184204+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2218,7 +2248,7 @@
       "country": "尼泊尔",
       "url": "https://lawcommission.gov.np/content/13546/office-relocated/",
       "titleOriginal": "कार्यालय स्थानान्तरण भएको सूचना ।",
-      "observedAt": "2026-12-01T09:06:19.720867+00:00",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2228,7 +2258,7 @@
       "country": "尼泊尔",
       "url": "https://lawcommission.gov.np/category/right-to-information/",
       "titleOriginal": "सूचनाको हक बमोजिम सार्वजनिक गरिएको विवरण",
-      "observedAt": "2026-12-01T09:06:19.720867+00:00",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2238,7 +2268,27 @@
       "country": "尼泊尔",
       "url": "https://lawcommission.gov.np/our-team-detail/4011/",
       "titleOriginal": "जलेश्‍वर राम उपसचिव ‍एवम् सूचना अधिकारी",
-      "observedAt": "2026-12-01T09:06:19.720867+00:00",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "9ed6f6dd893f4e8b6a18",
+      "sourceId": "np-law",
+      "country": "尼泊尔",
+      "url": "https://lawcommission.gov.np/content/13638/science--technology-and-innovation-ordinance--2083/",
+      "titleOriginal": "विज्ञान, प्रविधि तथा नवप्रवर्तन अध्यादेश, २०८३",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
+      "publishedAt": null,
+      "status": "date-and-content-unverified"
+    },
+    {
+      "id": "be2aed1c719893475035",
+      "sourceId": "np-law",
+      "country": "尼泊尔",
+      "url": "https://lawcommission.gov.np/content/13637/nepal-science--technology-and-innovation-wisdom-establishment-ordinance-/",
+      "titleOriginal": "नेपाल विज्ञान, प्रविधि तथा नवप्रवर्तन प्रज्ञा-प्रतिष्‍ठान अध्यादेश, २०८३",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2248,7 +2298,7 @@
       "country": "尼泊尔",
       "url": "https://lawcommission.gov.np/content/13582/notice-regarding-registration-of-existing-list--/",
       "titleOriginal": "मौजुदा सूची दर्ता गर्ने सम्बन्धी सूचना - आ.व. २०८३-८४ ६ साउन, २०८३",
-      "observedAt": "2026-12-01T09:06:19.720867+00:00",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2258,7 +2308,7 @@
       "country": "尼泊尔",
       "url": "https://lawcommission.gov.np/content/13631/details-made-public-as-per-the-right/",
       "titleOriginal": "सूचनाको हक बमोजिम सार्वजनिक गरिएको विवरण- २०८३ वैशाख देखि भाद्र मसान्तसम्म १४ असोज, २०८३",
-      "observedAt": "2026-12-01T09:06:19.720867+00:00",
+      "observedAt": "2026-12-02T15:47:38.299732+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2268,7 +2318,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13843/about-information-and-information-date-2083-08-02-/",
       "titleOriginal": "सूचना तथा जानकारी बारे । ( मिति २०८३।०८।०२)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2278,7 +2328,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13830/notice-regarding-egp-system-2083-karthik-17/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा । (मिति २०८३।०७।१७ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2288,7 +2338,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13798/regarding-information-and-information--dated-2083-07-12-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा (मिति २०८३।०७।१२)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2298,7 +2348,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13786/notice--dated-07-11-2083-/",
       "titleOriginal": "सूचना (मिति २०८३।०७।११ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2308,7 +2358,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13455/regarding-information-and-information--date-2083-06-01-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा (मिति २०८३।०६।०१ गते )",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2318,7 +2368,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13441/regarding-information-and-information--date-2083-05-31-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा (मिति २०८३।०५।३१ गते) ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2328,7 +2378,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13383/e-gp-notice-2083-05-11/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2338,7 +2388,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13380/regarding-information-and-information--date-2083-05-11-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा (मिति २०८३।०५।११ गते) ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2348,7 +2398,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13338/regarding-entry-of-tender-documents-in-e-gp/",
       "titleOriginal": "e-GP प्रणालीमा बोलपत्र दस्तुर प्रविष्ट गर्ने सम्बन्धमा (मिति २०८३।०३।२९ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2358,7 +2408,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13335/regarding-information-and-information--date-2083-03-29-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा (मिति २०८३।०३।२९ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2368,7 +2418,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13334/notice-regarding-publication-of-annual-training-schedule/",
       "titleOriginal": "वार्षिक तालिम कार्यतालिका प्रकाशन सम्बन्धी सूचना (मिति २०८३।०३।२६ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2378,7 +2428,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13333/regarding-information-and-information-19/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना ( मिति २०८३।०३।१९ गते )",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2388,7 +2438,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13328/regarding-information-and-information-2/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (मिति २०८३।०२।२० गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2398,7 +2448,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13327/regarding-information-and-information-1/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना ( मिति २०८३।०२।१९ गते )",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2408,7 +2458,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13326/notice-regarding-the-extension-of-the-tender/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (मिति २०८३।०२।१८ गते)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2418,7 +2468,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13305/notice-for-enlistment--master-general-of-ordnance1/",
       "titleOriginal": "Notice for Enlistment, Master General of Ordnance (Provision)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2428,7 +2478,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13304/notice-for-enlistment--master-general-of-ordnance/",
       "titleOriginal": "Notice for Enlistment, Master General of Ordnance (Provision)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2438,7 +2488,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13303/regarding--information-and-information-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2448,7 +2498,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13301/regarding-information-and-information-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2458,7 +2508,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13300/public-procurement--second-amendment--ordinance--2083/",
       "titleOriginal": "सार्वजनिक खरिद (दोस्रो संशोधन) अध्यादेश, २०८३",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2468,7 +2518,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13298/details-published-in-accordance-with-section-5/",
       "titleOriginal": "सूचनाको हक सम्वन्धी ऐन, २०६४ को दफा ५ तथा सूचनाको हक सम्वन्धी नियमावली, २०६४ को नियम ३ बमोजिम सार्वजनिक गरिएको विवरण",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2478,7 +2528,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13295/notice-regarding-submission-of-tenders-in-electronic/",
       "titleOriginal": "विद्युतीय खरिद प्रणाली (e-GP) मा बोलपत्र पेश गर्ने म्याद सार्वजनिक बिदाको दिन नपर्ने सम्बन्धि सूचना ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2488,7 +2538,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13294/regarding-the-collection-of-suggestions-act-2063/",
       "titleOriginal": "सार्वजनिक खरिद ऐन, २०६३ लाई संशोधन गर्न बनेको विधेयक को प्रारम्भिक मस्यौदा उपर सुझाब संकलन सम्बन्धमा |",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2498,7 +2548,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13292/regarding-the-provision-of-articles-and-compositions/",
       "titleOriginal": "लेख तथा रचना उपलब्ध गराउने सम्बन्धमा (समय थप गरिएको सूचना)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2508,7 +2558,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13291/very-important-notice-for-bidders-using-electronic/",
       "titleOriginal": "विद्युतीय खरिद प्रणाली (e-GP) प्रयोग गर्ने बोलपत्रदाताहरुका लागि अत्यन्त जरुरी सूचना ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2518,7 +2568,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13290/ghodejatra-notice/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद सम्बन्धी सूचना (२०८१-१२-०४)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2528,7 +2578,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13288/notice-regarding-bid-deadline-in-electronic-procurement/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2538,7 +2588,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13287/myad-thap11-13/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/११/१३)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2548,7 +2598,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13286/information-on-providing-articles--compositions-for-public/",
       "titleOriginal": "सार्वजनिक खरिद पत्रिकाको लागि लेख, रचना उपलब्ध गराइदिने सुचना।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2558,7 +2608,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13282/myad-thap-10-18/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/१०/१८)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2568,7 +2618,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13281/myad-thap-2082-10-15/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/१०/१५)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2578,7 +2628,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13279/myad-thap-09-13/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०९/१३)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2588,7 +2638,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13278/notice-regarding-extension-of-bids-in-electronic1/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०९/११)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2598,7 +2648,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13277/myad-thap-12-21/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०९/०६)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2608,7 +2658,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13276/show-cause-notice-on-contract-non-performance-and/",
       "titleOriginal": "Show Cause Notice on Contract Non-Performance and Proposed Termination",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2618,7 +2668,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13275/myadthap/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०७/३०)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2628,7 +2678,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13272/e-p-c-directory--2079-notice-regarding-cancellation-/",
       "titleOriginal": "ई.पी.सी. निर्देशिका, २०७९ खारेज सम्बन्धि सूचना ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2638,7 +2688,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13270/notice-regarding-extension-of-bids-in-electronic/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०७/२१)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2648,7 +2698,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13269/very-important-information-regarding-the-use-of/",
       "titleOriginal": "e-GP प्रणाली प्रयोग सम्बन्धी अत्यन्त जरुरी सूचना !",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2658,7 +2708,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13268/myad-thap-07-11/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको पुन: म्याद थप सम्बन्धी सूचना (२०८२/०७/११)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2668,7 +2718,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13267/notice-regarding-renewal-of-bids-in-electronic/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको पुन: म्याद थप सम्बन्धी सूचना (२०८२/०७/०९)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2678,7 +2728,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13266/notice-regarding-extension-of-tender-period-in/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०७/०९)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2688,7 +2738,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13265/bid-expired-notice/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०६/२३)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2698,7 +2748,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13264/in-relation-to-being-closed-the-electrical/",
       "titleOriginal": "विद्युतीय खरिद प्रणाली बन्द रहेको सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2708,7 +2758,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13263/expired-notification-in-the-electrical-procurement-system/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०६/२२)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2718,7 +2768,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13262/excluded-notifications-on-the-electric-buid-system/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०६/१९)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2728,7 +2778,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13261/information-related-to-technical-assistance-of-the/",
       "titleOriginal": "e-GP प्रणालीको प्राविधिक सहायता बन्द रहने सम्बन्धि सूचना ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2738,7 +2788,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13257/in-the-technical-assistance-system-of-electric/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीको प्राविधिक सहायता सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2748,7 +2798,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13260/expired-notifications-in-the-electrical-provision-system/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०५/२९)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2758,7 +2808,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13259/notice-5-25-latest/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०५/२५)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2768,7 +2818,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13258/expired-notification-in-the-electrical-provision-system/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०५/२४)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2778,7 +2828,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13255/directory-to-operate-public-supply--management-and/",
       "titleOriginal": "सेवाप्रदायक मार्फत सार्वजनिक पुर्वाधारको संचालन, व्यवस्थापन र मर्मत सेवा खरिद गर्ने सम्बन्धी निर्देशिका, २०८२",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2788,7 +2838,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13252/notice-of-the-information-text-usahali--cantin-/",
       "titleOriginal": "केसरमहलमा चमेना गृह (क्यान्टिन) सञ्चालनका लागि दरभाउपत्र आव्हानको सूचना",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2798,7 +2848,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13251/information-related-to-publication-of-the-undertaking-/",
       "titleOriginal": "उपक्रमका नाम प्रकाशन सम्बन्धी सूचना ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2808,7 +2858,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13250/expired-notifications-on-the-electrical-provision-system/",
       "titleOriginal": "विद्युतीय खरिद प्रणालीमा बोलपत्रको म्याद थप सम्बन्धी सूचना (२०८२/०४/१८)",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2818,7 +2868,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13244/importance-information-on-oct-of-otp-in/",
       "titleOriginal": "बोलपत्रदाताको Login मा OTP लागु गरिने सम्बन्धी जरुरी सूचना",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2828,7 +2878,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13243/public-purchase-magazine--2082/",
       "titleOriginal": "सार्वजनिक खरिद पत्रिका, २०८२",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2838,7 +2888,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13236/press-release/",
       "titleOriginal": "प्रेस विज्ञप्ति: e-GP प्रणालीको विषयमा फैलाइएको अपवाहको सम्बन्धमा सत्यतथ्य खुलाईको ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2848,7 +2898,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13231/public-procurement--fourteenth-amendment--rules----2082/",
       "titleOriginal": "सार्वजनिक खरिद (चौधौँ संशोधन), नियमावली, - २०८२",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2858,7 +2908,7 @@
       "country": "尼泊尔",
       "url": "https://ppmo.gov.np/content/13230/in-relation-to-information-and-information-/",
       "titleOriginal": "सूचना तथा जानकारी सम्बन्धमा ।",
-      "observedAt": "2026-12-01T09:06:20.210803+00:00",
+      "observedAt": "2026-12-02T15:47:38.667078+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2868,7 +2918,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13574/notice-regarding-issuance-of-will-invoice-/",
       "titleOriginal": "विल/बीजक जारी गर्ने सम्बन्धी सूचना।",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2878,7 +2928,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13518/information-officer-contact-number/",
       "titleOriginal": "कार्यालयगत सूचना अधिकारीको सम्पर्क नम्बर",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2888,7 +2938,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/category/rti/",
       "titleOriginal": "सूचना प्राप्त गर्ने अधिकार",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2898,7 +2948,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/our-team-detail/13194/",
       "titleOriginal": "दिनेश पाण्डे सूचना अधिकारी (निर्देशक)",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2908,7 +2958,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13684/notice-of-invitation-to-bid-for-purchase/",
       "titleOriginal": "Power Backup System खरिद सम्बन्धी बोलपत्र आव्हानको सूचना १८ कात्तिक, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2918,7 +2968,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13669/loi/",
       "titleOriginal": "सिलबन्दी दरभाउपत्र स्वीकृत गरिएको सम्बन्धी सूचना २६ असोज, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2928,7 +2978,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13661/notice-regarding-acceptance-of-seal-bond/",
       "titleOriginal": "सिलबन्दी दरभाउपत्र स्वीकृत गरिएको सम्बन्धी सूचना २३ असोज, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2938,7 +2988,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13657/notice-regarding-approval-of-sealed-bill/",
       "titleOriginal": "सिलबन्दी दरभाउपत्र स्वीकृत गरिएको सम्बन्धी सूचना १६ असोज, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2948,7 +2998,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13600/right-to-information---rti-2082-083--/",
       "titleOriginal": "सूचनाको हक ( RTI 2082.083 ) वैशाख-असार १९ साउन, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2958,7 +3008,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13522/right-to-information-from-january-2082-to/",
       "titleOriginal": "सूचनाको हक २०८२ माघ देखि चैत्र मसान्तसम्म २४ बैशाख, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2968,7 +3018,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13451/right-to-information--rti-2082-083--kartik-paush/",
       "titleOriginal": "सूचनाको हक( RTI 2082.083 ) कार्तिक-पौष २० चैत, २०८२",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2978,7 +3028,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13346/right-to-information--shravan-azoj-2082-/",
       "titleOriginal": "सूचनाको हक (श्रावण -असोज २०८२) २२ मंसिर, २०८२",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2988,7 +3038,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13700/public-information-notice/",
       "titleOriginal": "सार्वजनिक सूचना। ९ मंसिर, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -2998,7 +3048,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13699/important-information-regarding-the-issuance-of-bill/",
       "titleOriginal": "यथार्थ मूल्यमा बिल बिजक जारी गर्ने सम्बन्धी अत्यन्त जरूरी सूचना । ९ मंसिर, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3008,7 +3058,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13707/press-release-regarding-the-completion-of-the/",
       "titleOriginal": "नेपाल सरकार र संयुक्त अरब इमिरेट्स (यूएई) बीच दोहोरो कराधान मुक्ति तथा वित्तीय छल निरोध सम्झौता (DTAA) सम्बन्धी दोस्रो चरणको वार्ता सम्पन्न सम्बन्धी प्रेस विज्ञप्ति । १५ मंसिर, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3018,7 +3068,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/content/13691/national-tax-day-2083-press-release/",
       "titleOriginal": "राष्ट्रिय कर दिवस २०८3 प्रेस विज्ञप्ति २ मंसिर, २०८३",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3028,7 +3078,7 @@
       "country": "尼泊尔",
       "url": "https://ird.gov.np/gallery/detail/8700",
       "titleOriginal": "डिजिटल शासन सूचना तथा सञ्चार प्रविधि पुरस्कार २०२० २ फोटोहरू",
-      "observedAt": "2026-12-01T09:06:20.467570+00:00",
+      "observedAt": "2026-12-02T15:47:38.734273+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3038,7 +3088,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/category/rights-to-information/",
       "titleOriginal": "सूचनाको हक सम्बन्धी विवरण",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3048,7 +3098,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/category/press-release",
       "titleOriginal": "प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3058,7 +3108,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/our-team-detail/4/",
       "titleOriginal": "श्री मनोज रेग्मी उप-सचिव (सूचना अधिकारी तथा गुनासो सुन्ने अधिकारी)",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3068,7 +3118,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/content/109/press-release-of-the-68th-board-meeting/",
       "titleOriginal": "अठसट्ठीऔँ बोर्ड बैठकको प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3078,7 +3128,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/content/101/notice-regarding-call-for-applications-for-the/",
       "titleOriginal": "लगानी बोर्डको प्रमुख कार्यकारी अधिकृत पदका लागि निवेदन आह्वान सम्बन्धी सूचना",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3088,7 +3138,7 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/content/99/press-release--thirteenth-monitoring-and-facilitation-committee-/",
       "titleOriginal": "प्रेस विज्ञप्ति (तेह्रौं अनुगमन तथा सहजीकरण समिति)",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     },
@@ -3098,24 +3148,12 @@
       "country": "尼泊尔",
       "url": "https://ibn.gov.np/content/110/press-release-regarding-the-video-material-circulated/",
       "titleOriginal": "लगानी बोर्डको कार्यालयका सम्बन्धमा प्रसारित भिडियो सामग्रीबारे प्रेस विज्ञप्ति",
-      "observedAt": "2026-12-01T09:06:21.817668+00:00",
+      "observedAt": "2026-12-02T15:47:40.543257+00:00",
       "publishedAt": null,
       "status": "date-and-content-unverified"
     }
   ],
   "socialCandidates": [
-    {
-      "sourceId": "np-nta",
-      "url": "https://www.facebook.com/NepalTelecommunicationsAuthority/",
-      "evidenceUrl": "https://www.nta.gov.np/",
-      "status": "needs-ownership-review"
-    },
-    {
-      "sourceId": "np-nta",
-      "url": "https://twitter.com/ntagovnp",
-      "evidenceUrl": "https://www.nta.gov.np/",
-      "status": "needs-ownership-review"
-    },
     {
       "sourceId": "np-mocit",
       "url": "https://www.facebook.com/HelloMoCIT/",
@@ -3246,6 +3284,42 @@
       "sourceId": "np-cgnet",
       "url": "https://www.linkedin.com/company/cg-communications-ltd-np/posts/?feedView=all",
       "evidenceUrl": "https://cgnet.com.np/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://www.facebook.com/techpananews",
+      "evidenceUrl": "https://www.techpana.com/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://x.com/techpananp",
+      "evidenceUrl": "https://www.techpana.com/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://www.facebook.com/techpananews",
+      "evidenceUrl": "https://www.techpana.com/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://x.com/techpananp",
+      "evidenceUrl": "https://www.techpana.com/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://www.facebook.com/techpananews",
+      "evidenceUrl": "https://www.techpana.com/",
+      "status": "needs-ownership-review"
+    },
+    {
+      "sourceId": "np-techpana",
+      "url": "https://x.com/techpananp",
+      "evidenceUrl": "https://www.techpana.com/",
       "status": "needs-ownership-review"
     },
     {
