@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:14.579920+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:44.742164+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:14.579920+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:44.742164+00:00",
       "scanError": "URLError"
     },
     {
@@ -50,10 +50,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:14.580586+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:44.742876+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:14.580586+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:44.742876+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -78,8 +78,8 @@
       "lastCollectedAt": "2026-12-05T02:05:57.387829+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-06T01:16:22.064485+00:00",
-      "scanError": "TimeoutError"
+      "lastAttemptAt": "2026-12-07T01:29:51.101767+00:00",
+      "scanError": "URLError"
     },
     {
       "id": "np-law",
@@ -100,10 +100,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:22.264318+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:51.382588+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:22.264318+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:51.382588+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -128,7 +128,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:22.435056+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:51.439154+00:00",
       "scanError": "URLError"
     },
     {
@@ -150,10 +150,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:22.561312+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:51.773259+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:22.561312+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:51.773259+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -175,10 +175,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:22.700860+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:51.944522+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:22.700860+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:51.944522+00:00",
       "scanError": "HTTPError"
     },
     {
@@ -200,10 +200,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-06T01:16:24.522912+00:00",
+      "lastCollectedAt": "2026-12-07T01:29:53.442357+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-06T01:16:24.522912+00:00",
+      "lastAttemptAt": "2026-12-07T01:29:53.442357+00:00",
       "scanError": "HTTPError"
     }
   ],
