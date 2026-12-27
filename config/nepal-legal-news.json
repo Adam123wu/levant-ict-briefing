@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-26T23:04:31.461269+00:00",
+      "lastCollectedAt": "2026-12-27T23:17:58.684640+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:31.461269+00:00",
+      "lastAttemptAt": "2026-12-27T23:17:58.684640+00:00",
       "scanError": "URLError"
     },
     {
@@ -53,8 +53,8 @@
       "lastCollectedAt": "2026-12-25T23:34:45.492696+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:31.461936+00:00",
-      "scanError": "HTTPError"
+      "lastAttemptAt": "2026-12-27T23:17:58.685336+00:00",
+      "scanError": "URLError"
     },
     {
       "id": "np-nrb",
@@ -75,10 +75,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-26T23:04:37.959915+00:00",
+      "lastCollectedAt": "2026-12-27T23:18:08.555984+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-26T23:04:37.959915+00:00",
+      "lastAttemptAt": "2026-12-27T23:18:08.555984+00:00",
       "scanError": "URLError"
     },
     {
@@ -95,15 +95,15 @@
       "handle": "",
       "owner": "Nepal Law Commission",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-26T23:04:38.319873+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:38.319873+00:00",
+      "lastAttemptAt": "2026-12-27T23:18:09.095603+00:00",
       "scanError": "URLError"
     },
     {
@@ -128,7 +128,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:38.856880+00:00",
+      "lastAttemptAt": "2026-12-27T23:18:10.027804+00:00",
       "scanError": "URLError"
     },
     {
@@ -153,8 +153,8 @@
       "lastCollectedAt": "2026-12-24T23:47:45.024047+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:39.360649+00:00",
-      "scanError": "HTTPError"
+      "lastAttemptAt": "2026-12-27T23:18:11.882116+00:00",
+      "scanError": "URLError"
     },
     {
       "id": "np-ird",
@@ -170,15 +170,15 @@
       "handle": "",
       "owner": "Inland Revenue Department",
       "enabled": true,
-      "status": "官网可读取·内容待核验",
-      "statusEn": "Website readable; content pending review",
+      "status": "扫描失败·待重试",
+      "statusEn": "Scan failed; retry needed",
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
       "lastCollectedAt": "2026-12-26T23:04:39.915050+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:39.915050+00:00",
+      "lastAttemptAt": "2026-12-27T23:18:12.165751+00:00",
       "scanError": "URLError"
     },
     {
@@ -203,8 +203,8 @@
       "lastCollectedAt": "2026-12-24T23:47:46.930517+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-26T23:04:40.496254+00:00",
-      "scanError": "HTTPError"
+      "lastAttemptAt": "2026-12-27T23:18:16.982600+00:00",
+      "scanError": "URLError"
     }
   ],
   "items": [],
