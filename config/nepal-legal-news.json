@@ -25,10 +25,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-27T23:17:58.684640+00:00",
+      "lastCollectedAt": "2026-12-29T02:36:44.850271+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nta.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:17:58.684640+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:44.850271+00:00",
       "scanError": "URLError"
     },
     {
@@ -53,7 +53,7 @@
       "lastCollectedAt": "2026-12-25T23:34:45.492696+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://mocit.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:17:58.685336+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:44.851225+00:00",
       "scanError": "URLError"
     },
     {
@@ -75,10 +75,10 @@
       "posts14d": null,
       "verifiedBy": "机构/媒体公开网站；采集状态单独记录",
       "verifiedByEn": "Public organization or publisher website; scan status recorded separately",
-      "lastCollectedAt": "2026-12-27T23:18:08.555984+00:00",
+      "lastCollectedAt": "2026-12-29T02:36:54.257398+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://www.nrb.org.np/",
-      "lastAttemptAt": "2026-12-27T23:18:08.555984+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:54.257398+00:00",
       "scanError": "URLError"
     },
     {
@@ -103,7 +103,7 @@
       "lastCollectedAt": "2026-12-26T23:04:38.319873+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://lawcommission.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:18:09.095603+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:54.502660+00:00",
       "scanError": "URLError"
     },
     {
@@ -128,7 +128,7 @@
       "lastCollectedAt": null,
       "scope": "Nepal",
       "verificationUrl": "https://rajpatra.dop.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:18:10.027804+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:54.906608+00:00",
       "scanError": "URLError"
     },
     {
@@ -153,7 +153,7 @@
       "lastCollectedAt": "2026-12-24T23:47:45.024047+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ppmo.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:18:11.882116+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:57.549530+00:00",
       "scanError": "URLError"
     },
     {
@@ -178,7 +178,7 @@
       "lastCollectedAt": "2026-12-26T23:04:39.915050+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ird.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:18:12.165751+00:00",
+      "lastAttemptAt": "2026-12-29T02:36:57.565809+00:00",
       "scanError": "URLError"
     },
     {
@@ -203,7 +203,7 @@
       "lastCollectedAt": "2026-12-24T23:47:46.930517+00:00",
       "scope": "Nepal",
       "verificationUrl": "https://ibn.gov.np/",
-      "lastAttemptAt": "2026-12-27T23:18:16.982600+00:00",
+      "lastAttemptAt": "2026-12-29T02:37:03.158800+00:00",
       "scanError": "URLError"
     }
   ],
